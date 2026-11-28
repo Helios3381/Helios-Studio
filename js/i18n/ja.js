@@ -22,7 +22,7 @@ export default {
   'p2.desc': '日本中の旅を記録すると、訪れた都道府県が地図にひとつずつ埋まっていきます。',
   'p2.b1': '旅・スポット・住んだ場所を記録', 'p2.b2': '47 都道府県の訪問マップ', 'p2.b3': 'OneNote からの取り込み・書き出し',
 
-  'p3.name': '結婚式パーティーゲーム', 'p3.kind': 'オーダーメイド・Web ＋ Unity WebGL', 'p3.alt': '結婚式パーティーゲームのホーム画面',
+  'p3.name': '結婚式パーティーゲーム', 'p3.kind': 'オーダーメイド・Web ＋ Unity WebGL', 'p3.img': 'assets/images/wedding-app-ja.jpg', 'p3.alt': '結婚式パーティーゲームのホーム画面',
   'p3.desc': 'ゲストがスマホで開く結婚式の Web アプリ。ランゲーム、景品つきカードガチャ、リアルタイムのメッセージ、写真プリントまで。',
   'p3.b1': '100 人以上の同時アクセスに対応', 'p3.b2': '3 か国語対応、新郎新婦用の管理画面つき', 'p3.more': '事例を読む →',
 
@@ -41,6 +41,7 @@ export default {
 
   'case.eyebrow': '事例', 'case.title': 'ゲスト全員が遊べる結婚式',
   'case.sub': '100 人以上が集まる結婚式のために、QR コードを読み取るだけで開けるパーティー用 Web アプリを作りました。インストールも会員登録も不要です。',
+  'case.video': '紹介ムービーを見る', 'case.vsrc': 'assets/generated/video/wedding-promo-ja.mp4', 'case.vposter': 'assets/generated/video/wedding-promo-ja.jpg', 'case.valt': '結婚式パーティーゲームの紹介ムービー',
   'case.cap': '結婚式パーティーゲームのホーム画面',
   'c1.t': 'スタンプラリー', 'c1.d': '4 つの遊びで 4 つのスタンプ。全部そろうとボーナスがもらえます。',
   'c2.t': 'Unity のランゲーム', 'c2.d': 'リアルタイムのランキングつき WebGL ゲーム。上位 3 名はステージで表彰。',

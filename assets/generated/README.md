@@ -8,3 +8,5 @@ Images made by Claude Code or by scripts, kept apart from hand-made files. Scree
 | `icons/favicon.svg` | Browser tab icon: gold sun on a navy tile | Hand-written SVG by Claude Code | `index.html` `<link rel="icon">` |
 | `icons/apple-touch-icon.png` | 180×180 home-screen icon, same design as the favicon | `swift tools/make-icons.swift assets/generated/icons` | `index.html` `<link rel="apple-touch-icon">` |
 | `icons/og-image.png` | 1200×630 share image: sun, "Helios Studio", tagline, the three languages | `swift tools/make-icons.swift assets/generated/icons` (Avenir Next) | `index.html` `og:image` |
+| `video/wedding-promo-{en,ja,zh}.mp4` | 36-second promo video for the wedding party app (web + Unity), 1280×720 H.264, no audio | `swift tools/make-promo.swift <en\|ja\|zh> tools/promo-shots assets/generated/video` from the screenshots in `tools/promo-shots/` (sample couple names; the Unity title's real names are covered by a label) | `index.html` case study `<video>` |
+| `video/wedding-promo-{en,ja,zh}.jpg` | Poster frame for each video | Written by the same script | `index.html` `<video poster>` |
