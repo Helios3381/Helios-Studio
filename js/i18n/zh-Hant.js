@@ -14,9 +14,10 @@ export default {
   'plat.title': '除了以上產品，我們也能開發：', 'plat.android': 'Android App', 'plat.windows': 'Windows 應用程式', 'plat.ios': 'iOS App', 'plat.unity': 'Unity 遊戲（PC・瀏覽器）', 'plat.web': '網站與 Web App',
   'tag.dev': '開發中', 'tag.live': '已上線', 'tag.open': '接受委託',
 
-  'p1.name': '魔王的遺志', 'p1.kind': '3D 動作 RPG・Unity・PC',
-  'p1.desc': '敗給勇者的魔王麾下青年札因，率領四散的魔族建立秘密基地，蟄伏七年，奪回世界的故事。',
-  'p1.b1': '全 12 章，主線任務 26 個、支線任務 15 個', 'p1.b2': '5 位同伴與可升級的秘密基地', 'p1.b3': '支援日文、英文、繁體中文',
+  'p1.name': '魔王的遺志', 'p1.kind': '3D 動作 RPG・Unity・PC / iOS / Android',
+  'p1.desc': '在所有 RPG 裡，魔王都會被打倒。本作操控的是那位魔王的近衛賽恩。召集遭到獵捕的魔族建立軍團，讓勇者拯救的世界再次沉入黑夜。勇者是真正的正義，邪惡的是你這一方。',
+  'p1.b1': '分為三部的全 16 章，27 位頭目', 'p1.b2': '6 位同伴、秘密基地與地底的夜之街', 'p1.b3': '支援日文、英文、繁體中文',
+  'p1.more': '觀看預告片 →', 'p1.video': '魔王的遺志　預告片', 'p1.vsrc': 'assets/generated/video/demonking-trailer-zh.mp4', 'p1.vposter': 'assets/generated/video/demonking-trailer-zh.jpg', 'p1.valt': '魔王的遺志預告片',
 
   'p2.name': '日本足跡', 'p2.kind': '旅行紀錄 App・iOS',
   'p2.desc': '記錄在日本各地的旅行，去過的都道府縣會一個個填滿地圖。',

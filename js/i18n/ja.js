@@ -14,9 +14,10 @@ export default {
   'plat.title': '上記のプロダクトのほかに、次のアプリも開発できます。', 'plat.android': 'Android アプリ', 'plat.windows': 'Windows アプリ', 'plat.ios': 'iOS アプリ', 'plat.unity': 'Unity ゲーム（PC・ブラウザ）', 'plat.web': 'Web サイト・Web アプリ',
   'tag.dev': '開発中', 'tag.live': '公開中', 'tag.open': '受付中',
 
-  'p1.name': '魔王の遺志', 'p1.kind': '3D アクション RPG・Unity・PC',
-  'p1.desc': '勇者に敗れた魔王の配下だった青年ザイン。散り散りになった魔族を率いて秘密基地を築き、七年の雌伏を経て世界を取り戻す物語。',
-  'p1.b1': '全 12 章、メインクエスト 26 本・サイドクエスト 15 本', 'p1.b2': '5 人の仲間と、強化できる秘密基地', 'p1.b3': '日本語・英語・繁体字中国語に対応',
+  'p1.name': '魔王の遺志', 'p1.kind': '3D アクション RPG・Unity・PC / iOS / Android',
+  'p1.desc': 'どの RPG でも、魔王は倒される。本作で操るのは、その魔王の近衛ザイン。狩られた魔族を集めて軍団を築き、勇者が救った世界をもう一度夜に沈める。勇者は本物の正義で、悪はこちらの側。',
+  'p1.b1': '三部構成の全 16 章、ボス 27 体', 'p1.b2': '6 人の仲間、秘密基地と地下の夜の街', 'p1.b3': '日本語・英語・繁体字中国語に対応',
+  'p1.more': '予告編を見る →', 'p1.video': '魔王の遺志　予告編', 'p1.vsrc': 'assets/generated/video/demonking-trailer-ja.mp4', 'p1.vposter': 'assets/generated/video/demonking-trailer-ja.jpg', 'p1.valt': '魔王の遺志の予告編',
 
   'p2.name': '足あとジャパン', 'p2.kind': '旅の記録アプリ・iOS',
   'p2.desc': '日本中の旅を記録すると、訪れた都道府県が地図にひとつずつ埋まっていきます。',
