@@ -15,7 +15,7 @@ export default {
   'tag.dev': '開発中', 'tag.live': '公開中', 'tag.open': '受付中',
 
   'p1.name': '魔王の遺志', 'p1.kind': '3D アクション RPG・Unity・PC / iOS / Android',
-  'p1.desc': 'どの RPG でも、魔王は倒される。本作で操るのは、その魔王の近衛ザイン。狩られた魔族を集めて軍団を築き、勇者が救った世界をもう一度夜に沈める。勇者は本物の正義で、悪はこちらの側。',
+  'p1.desc': '勇者が魔王を討ち、世界には光が戻った。魔王の近衛ザインは、狩られる魔族を集めて軍団を築き、世界をもう一度夜に沈めるために立ち上がる。',
   'p1.b1': '三部構成の全 16 章、ボス 27 体', 'p1.b2': '6 人の仲間、秘密基地と地下の夜の街', 'p1.b3': '日本語・英語・繁体字中国語に対応',
   'p1.more': '予告編を見る →', 'p1.video': '魔王の遺志　予告編', 'p1.vsrc': 'assets/generated/video/demonking-trailer-ja.mp4', 'p1.vposter': 'assets/generated/video/demonking-trailer-ja.jpg', 'p1.valt': '魔王の遺志の予告編',
 

@@ -15,7 +15,7 @@ export default {
   'tag.dev': '開發中', 'tag.live': '已上線', 'tag.open': '接受委託',
 
   'p1.name': '魔王的遺志', 'p1.kind': '3D 動作 RPG・Unity・PC / iOS / Android',
-  'p1.desc': '在所有 RPG 裡，魔王都會被打倒。本作操控的是那位魔王的近衛賽恩。召集遭到獵捕的魔族建立軍團，讓勇者拯救的世界再次沉入黑夜。勇者是真正的正義，邪惡的是你這一方。',
+  'p1.desc': '勇者討伐了魔王，世界重歸光明。魔王的近衛賽恩召集遭到獵捕的魔族、建立軍團，為了讓世界再次沉入黑夜而起身。',
   'p1.b1': '分為三部的全 16 章，27 位頭目', 'p1.b2': '6 位同伴、秘密基地與地底的夜之街', 'p1.b3': '支援日文、英文、繁體中文',
   'p1.more': '觀看預告片 →', 'p1.video': '魔王的遺志　預告片', 'p1.vsrc': 'assets/generated/video/demonking-trailer-zh.mp4', 'p1.vposter': 'assets/generated/video/demonking-trailer-zh.jpg', 'p1.valt': '魔王的遺志預告片',
 
