@@ -7,10 +7,9 @@ export default {
   'hero.title': '<span class="nw"><em>點亮</em>每個日常時刻</span><span class="nw">的遊戲與 App。</span>',
   'hero.lead': 'Helios Studio 從企劃到開發，打造遊戲、手機 App 與網站。也為你的特別日子製作獨一無二的 App，例如讓賓客津津樂道的婚禮派對遊戲。',
   'hero.cta': '開始合作', 'hero.cta2': '看看作品',
-  'hero.f1': '項產品', 'hero.f2': '種語言', 'hero.f3': '年工程經驗',
+  'hero.f1': '項產品', 'hero.f2': '種語言：英文、日文、繁體中文', 'hero.f3': '年工程經驗',
 
   'work.eyebrow': '產品', 'work.title': '我們正在做的東西',
-  'work.sub': '從完整的 3D 動作 RPG 到旅行紀錄 App，每項產品的企劃、設計、開發與翻譯都由我們親手完成。',
   'plat.title': '除了以上產品，我們也能開發：', 'plat.android': 'Android App', 'plat.windows': 'Windows 應用程式', 'plat.ios': 'iOS App', 'plat.unity': 'Unity 遊戲（PC・瀏覽器）', 'plat.web': '網站與 Web App',
   'tag.dev': '開發中', 'tag.live': '已上線', 'tag.open': '接受委託',
 
@@ -23,7 +22,7 @@ export default {
   'p2.desc': '記錄在日本各地的旅行，去過的都道府縣會一個個填滿地圖。',
   'p2.b1': '記錄旅程、景點與住過的地方', 'p2.b2': '47 都道府縣的足跡地圖', 'p2.b3': '可從 OneNote 匯入、匯出到 OneNote',
 
-  'p3.name': '婚禮派對遊樂園', 'p3.kind': '客製委託・Web ＋ Unity WebGL', 'p3.img': 'assets/images/wedding-app.jpg', 'p3.alt': '婚禮派對遊樂園的首頁畫面',
+  'p3.name': '婚禮派對遊樂園', 'p3.kind': '客製委託・Web ＋ Unity', 'p3.img': 'assets/generated/video/wedding-promo-zh.jpg', 'case.img': 'assets/images/wedding-app.jpg', 'p3.alt': '婚禮派對遊樂園的首頁畫面',
   'p3.desc': '賓客用手機打開的婚禮 Web App：跑酷遊戲、有獎品的抽卡、即時祝福留言，還有照片沖印。',
   'p3.b1': '支援 100 人以上同時使用', 'p3.b2': '三種語言，附新人專用的管理畫面', 'p3.more': '閱讀案例 →',
 
@@ -34,8 +33,8 @@ export default {
   'svc.eyebrow': '服務', 'svc.title': '為你量身打造的 App',
   'svc.sub': '告訴我們你的想法，我們負責企劃、設計、開發到上線。小型案件與個人委託都非常歡迎。',
   's1.t': '婚禮・活動遊戲', 's1.d': '為婚禮、派對、公司活動打造的互動頁面：小遊戲、抽獎、賓客留言、照片收集等。',
-  's2.t': '遊戲', 's2.d': '瀏覽器（WebGL）、PC 與手機的 Unity 遊戲，從休閒遊戲到有劇情的 RPG。',
-  's3.t': '手機與 Windows App', 's3.d': 'iOS（Swift）與 Android（Kotlin）原生 App，以及 Windows 桌面應用程式（C#），從原型到上線。',
+  's2.t': '遊戲', 's2.d': 'PC、手機與瀏覽器的 Unity 遊戲，從休閒遊戲到有劇情的 RPG。',
+  's3.t': '手機與 Windows App', 's3.d': 'iOS 與 Android 原生 App，以及 Windows 桌面應用程式，從原型到上線。',
   's4.t': '網站與 Web App', 's4.d': '響應式網站，以及具備即時資料庫、登入、表單與管理畫面的 Web App。',
   's5.t': '預設三種語言', 's5.d': '所有作品都能以英文、日文、繁體中文上線，由母語程度的人撰寫，不是機器翻譯。',
   's6.t': '工具與自動化', 's6.d': '幫你省時間的小工具：資料輸入、上傳雲端、試算表，以及與 Google 或 Microsoft 服務的串接。',
@@ -45,7 +44,7 @@ export default {
   'case.video': '觀看介紹影片', 'case.vsrc': 'assets/generated/video/wedding-promo-zh.mp4', 'case.vposter': 'assets/generated/video/wedding-promo-zh.jpg', 'case.valt': '婚禮派對遊樂園介紹影片',
   'case.cap': '婚禮派對遊樂園的首頁畫面',
   'c1.t': '集章活動', 'c1.d': '四個活動、四枚印章，集滿就能拿到加碼。',
-  'c2.t': 'Unity 跑酷遊戲', 'c2.d': '附即時排行榜的 WebGL 遊戲，前三名上台領獎。',
+  'c2.t': 'Unity 跑酷遊戲', 'c2.d': '附即時排行榜的 Unity 遊戲，前三名上台領獎。',
   'c3.t': '公平的獎品抽卡', 'c3.d': '全場只有三張稀有卡，每位賓客機率相同，也不會重複得獎。',
   'c4.t': '即時祝福留言', 'c4.d': '送出的祝福會在同一瞬間，以彈幕飛過每個人的手機。',
   'c5.t': '照片沖印寄到府', 'c5.d': '賓客選好的照片會存到 Google 雲端硬碟，婚禮後沖印並郵寄。',
@@ -60,7 +59,7 @@ export default {
   'about.eyebrow': '創辦人', 'about.role': '創辦人・軟體工程師・遊戲開發者',
   'about.p1': '2020 年畢業於香港理工大學電子及資訊工程學系，畢業後於香港從事軟體開發工作，2024 年起以日本為據點。',
   'about.p2': '具備逾六年軟體開發經驗，專業領域涵蓋前端與後端開發，以及機器人與產業設備軟體。創立 Helios Studio，致力於開發自有遊戲與應用程式，並為客戶量身打造兼具創意與品質的客製化 App，讓每一個重要時刻更加難忘。',
-  'about.lang': '語言', 'about.langs': '英文、日文（JLPT N1）、粵語、普通話',
+  'about.lang': '語言', 'about.langs': '英文、日文、粵語、普通話',
 
   'faq.eyebrow': '常見問題', 'faq.title': '大家常問的問題',
   'q1.q': '製作需要多久？', 'q1.a': '婚禮或活動 App 通常需要 4〜8 週，大型 App 會分階段規劃。如果日期已經確定，請盡早與我們聯絡。',
