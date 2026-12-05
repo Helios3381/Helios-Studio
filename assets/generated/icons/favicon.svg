@@ -1,7 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#1c2333"/>
-  <circle cx="32" cy="32" r="11" fill="#f59e0b"/>
-  <g stroke="#f59e0b" stroke-width="4.5" stroke-linecap="round">
-    <path d="M32 8v6M32 50v6M8 32h6M50 32h6M15 15l4.2 4.2M44.8 44.8L49 49M15 49l4.2-4.2M44.8 19.2L49 15"/>
-  </g>
+  <defs>
+      <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff6d5"/><stop offset=".22" stop-color="#f0cd7a"/><stop offset=".48" stop-color="#a8732a"/><stop offset=".68" stop-color="#f6dc95"/><stop offset=".84" stop-color="#d9a84f"/><stop offset="1" stop-color="#9c6a24"/></linearGradient>
+      <linearGradient id="navy" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#222c47"/><stop offset="1" stop-color="#0a0e18"/></linearGradient>
+      <radialGradient id="halo" r=".5"><stop offset="0" stop-color="#f0cd7a" stop-opacity=".28"/><stop offset="1" stop-color="#f0cd7a" stop-opacity="0"/></radialGradient>
+      <radialGradient id="spec" cx=".36" cy=".3" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".35" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+      <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".2"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+      <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6dc95" stop-opacity=".95"/><stop offset=".5" stop-color="#e2b35e" stop-opacity=".3"/><stop offset="1" stop-color="#f6dc95" stop-opacity=".65"/></linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#navy)"/>
+    <circle cx="32" cy="32" r="28" fill="url(#halo)"/>
+    <g fill="url(#gold)"><circle cx="32" cy="32" r="9.5"/><path d="M33.90 18.50L32.00 7.00L30.10 18.50zM38.46 20.06L39.65 13.52L35.87 18.99zM42.89 23.80L49.68 14.32L40.20 21.11zM45.01 28.13L50.48 24.35L43.94 25.54zM45.50 33.90L57.00 32.00L45.50 30.10zM43.94 38.46L50.48 39.65L45.01 35.87zM40.20 42.89L49.68 49.68L42.89 40.20zM35.87 45.01L39.65 50.48L38.46 43.94zM30.10 45.50L32.00 57.00L33.90 45.50zM25.54 43.94L24.35 50.48L28.13 45.01zM21.11 40.20L14.32 49.68L23.80 42.89zM18.99 35.87L13.52 39.65L20.06 38.46zM18.50 30.10L7.00 32.00L18.50 33.90zM20.06 25.54L13.52 24.35L18.99 28.13zM23.80 21.11L14.32 14.32L21.11 23.80zM28.13 18.99L24.35 13.52L25.54 20.06z"/></g>
+    <circle cx="32" cy="32" r="9.5" fill="url(#spec)"/>
+    <path d="M0 15A15 15 0 0 1 15 0h34a15 15 0 0 1 15 15v10Q32 35 0 25z" fill="url(#gloss)"/>
+    <rect x=".5" y=".5" width="63" height="63" rx="14.5" fill="none" stroke="url(#edge)"/>
 </svg>

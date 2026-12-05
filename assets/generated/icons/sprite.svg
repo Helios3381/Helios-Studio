@@ -1,10 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg">
-  <!-- Logo mark: a sun with eight rays -->
-  <symbol id="i-sun" viewBox="0 0 64 64">
-    <circle cx="32" cy="32" r="13"/>
-    <g stroke="currentColor" stroke-width="5" stroke-linecap="round">
-      <path d="M32 4v8M32 52v8M4 32h8M52 32h8M12.2 12.2l5.7 5.7M46.1 46.1l5.7 5.7M12.2 51.8l5.7-5.7M46.1 17.9l5.7-5.7"/>
-    </g>
+  <!-- Logo mark: a sun disc with sixteen tapered rays, long and short in turn -->
+  <symbol id="i-glyph" viewBox="0 0 64 64">
+    <circle cx="32" cy="32" r="9.5"/><path d="M33.90 18.50L32.00 7.00L30.10 18.50zM38.46 20.06L39.65 13.52L35.87 18.99zM42.89 23.80L49.68 14.32L40.20 21.11zM45.01 28.13L50.48 24.35L43.94 25.54zM45.50 33.90L57.00 32.00L45.50 30.10zM43.94 38.46L50.48 39.65L45.01 35.87zM40.20 42.89L49.68 49.68L42.89 40.20zM35.87 45.01L39.65 50.48L38.46 43.94zM30.10 45.50L32.00 57.00L33.90 45.50zM25.54 43.94L24.35 50.48L28.13 45.01zM21.11 40.20L14.32 49.68L23.80 42.89zM18.99 35.87L13.52 39.65L20.06 38.46zM18.50 30.10L7.00 32.00L18.50 33.90zM20.06 25.54L13.52 24.35L18.99 28.13zM23.80 21.11L14.32 14.32L21.11 23.80zM28.13 18.99L24.35 13.52L25.54 20.06z"/>
+  </symbol>
+  <!-- Full-colour logo: polished gold sun on a lacquered navy tile (halo, highlight on the disc, top gloss, lit gold edge) -->
+  <symbol id="i-logo" viewBox="0 0 64 64">
+    <defs>
+      <linearGradient id="g-gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff6d5"/><stop offset=".22" stop-color="#f0cd7a"/><stop offset=".48" stop-color="#a8732a"/><stop offset=".68" stop-color="#f6dc95"/><stop offset=".84" stop-color="#d9a84f"/><stop offset="1" stop-color="#9c6a24"/></linearGradient>
+      <linearGradient id="g-navy" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#222c47"/><stop offset="1" stop-color="#0a0e18"/></linearGradient>
+      <radialGradient id="g-halo" r=".5"><stop offset="0" stop-color="#f0cd7a" stop-opacity=".28"/><stop offset="1" stop-color="#f0cd7a" stop-opacity="0"/></radialGradient>
+      <radialGradient id="g-spec" cx=".36" cy=".3" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset=".35" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+      <linearGradient id="g-gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".2"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+      <linearGradient id="g-edge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6dc95" stop-opacity=".95"/><stop offset=".5" stop-color="#e2b35e" stop-opacity=".3"/><stop offset="1" stop-color="#f6dc95" stop-opacity=".65"/></linearGradient>
+    </defs>
+    <rect width="64" height="64" rx="15" fill="url(#g-navy)"/>
+    <circle cx="32" cy="32" r="28" fill="url(#g-halo)"/>
+    <use href="#i-glyph" fill="url(#g-gold)"/>
+    <circle cx="32" cy="32" r="9.5" fill="url(#g-spec)"/>
+    <path d="M0 15A15 15 0 0 1 15 0h34a15 15 0 0 1 15 15v10Q32 35 0 25z" fill="url(#g-gloss)"/>
+    <rect x=".5" y=".5" width="63" height="63" rx="14.5" fill="none" stroke="url(#g-edge)"/>
   </symbol>
 
   <!-- Service icons (24px line icons) -->
@@ -18,20 +32,19 @@
   <symbol id="i-in" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10.5" r="2.2"/><path stroke-linecap="round" d="M5.8 16.5c.6-1.8 1.8-2.7 3.2-2.7s2.6.9 3.2 2.7M14.5 10h4M14.5 13.5h3"/></g></symbol>
   <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M4 7l8 6 8-6"/></g></symbol>
 
-  <!-- Hero art: sun with slowly turning rays and an orbit of small planets (games, apps, web) -->
+  <!-- Hero art: the logo tile in a soft gold glow, a light sweep across it, and an orbit of small planets (games, apps, web) -->
   <symbol id="art-sun" viewBox="0 0 400 400">
     <defs>
-      <radialGradient id="g-core" cx="45%" cy="40%" r="60%"><stop offset="0" stop-color="#fff3c4"/><stop offset=".45" stop-color="#fbbf24"/><stop offset="1" stop-color="#ea580c"/></radialGradient>
-      <radialGradient id="g-glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity=".45"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient>
+      <radialGradient id="g-glow" r="50%"><stop offset="0" stop-color="#e2b35e" stop-opacity=".38"/><stop offset="1" stop-color="#e2b35e" stop-opacity="0"/></radialGradient>
+      <linearGradient id="g-sweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".3"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+      <clipPath id="c-tile"><rect x="110" y="110" width="180" height="180" rx="42"/></clipPath>
     </defs>
     <circle cx="200" cy="200" r="200" fill="url(#g-glow)"/>
-    <g class="rays" fill="#f59e0b" opacity=".85">
-      <path d="M200 30l9 52h-18zM200 370l-9-52h18zM30 200l52-9v18zM370 200l-52 9v-18zM79.8 79.8l43.1 30.4-12.7 12.7zM320.2 320.2l-43.1-30.4 12.7-12.7zM79.8 320.2l30.4-43.1 12.7 12.7zM320.2 79.8l-30.4 43.1-12.7-12.7z"/>
-    </g>
-    <circle cx="200" cy="200" r="150" fill="none" stroke="#f59e0b" stroke-opacity=".35" stroke-dasharray="4 10"/>
-    <circle cx="200" cy="200" r="92" fill="url(#g-core)"/>
-    <circle cx="200" cy="200" r="92" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="3"/>
-    <g class="orbit">
+    <circle cx="200" cy="200" r="150" fill="none" stroke="#e2b35e" stroke-opacity=".4" stroke-dasharray="4 10"/>
+    <circle cx="200" cy="200" r="122" fill="none" stroke="#e2b35e" stroke-opacity=".22" stroke-width="1.5"/>
+    <use href="#i-logo" x="110" y="110" width="180" height="180"/>
+    <g clip-path="url(#c-tile)"><g class="hero-shine"><rect x="0" y="40" width="44" height="320" fill="url(#g-sweep)" transform="rotate(25 22 200)"/></g></g>
+    <g class="hero-orbit">
       <circle cx="200" cy="50" r="18" fill="#2b4c7e"/><path d="M193 50h14M200 43v14" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
       <circle cx="330" cy="275" r="15" fill="#e11d48"/><path d="M330 283s-7-4-7-9a3.5 3.5 0 0 1 7-1.5 3.5 3.5 0 0 1 7 1.5c0 5-7 9-7 9z" fill="#fff"/>
       <circle cx="70" cy="275" r="15" fill="#0d9488"/><rect x="64" y="267" width="12" height="16" rx="2.5" fill="none" stroke="#fff" stroke-width="2.5"/>

@@ -33,7 +33,7 @@ svg{fill:currentColor}
 .top.scrolled{border-color:var(--line)}
 .bar{display:flex;align-items:center;gap:20px;height:64px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:500 1.2rem/1 var(--head);white-space:nowrap}.brand b{font-weight:800}
-.mark{width:32px;height:32px;color:var(--sun)}
+.mark{width:32px;height:32px}
 .menu{display:flex;gap:4px;margin-left:auto}
 .menu a{padding:8px 12px;border-radius:10px;text-decoration:none;color:var(--muted);font-weight:600}.menu a:hover{color:var(--ink);background:var(--bg2)}
 .menu .cta-sm{background:var(--ink);color:var(--bg)}.menu .cta-sm:hover{background:var(--sky);color:#fff}
@@ -64,8 +64,10 @@ svg{fill:currentColor}
 .facts{display:flex;gap:32px;list-style:none;padding:0;margin:36px 0 0}
 .facts b{display:block;font:800 2rem/1 var(--head)}.facts span{color:var(--muted);font-size:.9rem}
 .sun-art svg{width:100%;height:auto;max-width:420px;margin:0 auto;display:block}
-.sun-art .rays{transform-origin:200px 200px;animation:spin 60s linear infinite}
-.sun-art .orbit{transform-origin:200px 200px;animation:spin 24s linear infinite}
+/* These match inside the <use> copy of the sprite, so no .sun-art prefix */
+.hero-orbit{transform-origin:200px 200px;animation:spin 24s linear infinite}
+.hero-shine{animation:shine 6s ease-in-out 1s infinite}
+@keyframes shine{0%{transform:translateX(0)}35%,100%{transform:translateX(380px)}}
 @keyframes spin{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
@@ -117,18 +119,12 @@ svg{fill:currentColor}
 /* --- Founder --- */
 .about{display:grid;grid-template-columns:260px 1fr;gap:56px;align-items:start}
 .avatar{position:relative;aspect-ratio:1;border-radius:32px;background:linear-gradient(150deg,#1f2a44,#3b2a5a);display:grid;place-items:center;overflow:hidden;box-shadow:var(--shadow)}
-.avatar svg{position:absolute;width:150%;height:150%;color:var(--sun);opacity:.22}
+.avatar svg{position:absolute;width:150%;height:150%;color:#e2b35e;opacity:.2}
 .avatar b{position:relative;font:800 4.5rem var(--head);color:#fff}
 .role{color:var(--sun2);font-weight:700;margin-top:-.4em}
 .chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:20px 0}
 .chips li{padding:6px 12px;border-radius:999px;background:var(--bg2);border:1px solid var(--line);font-size:.85rem;font-weight:600}
 .meta{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin:0 0 20px}.meta dt{color:var(--muted);font-size:.85rem}.meta dd{margin:0;font-weight:600}
-
-/* --- FAQ --- */
-details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:12px;padding:0 20px}
-summary{cursor:pointer;font-weight:700;padding:18px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
-summary::-webkit-details-marker{display:none}summary::after{content:"+";font-size:1.4rem;line-height:1;color:var(--sun2)}details[open] summary::after{content:"−"}
-details p{color:var(--muted)}
 
 /* --- Contact --- */
 .contact{background:radial-gradient(ellipse at top,color-mix(in srgb,var(--sun) 18%,transparent),transparent 60%)}

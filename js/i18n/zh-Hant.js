@@ -1,16 +1,16 @@
 // --- Traditional Chinese ---
 export default {
-  'meta.title': 'Helios Studio｜用心製作的遊戲與 App',
+  'meta.title': 'Helios Studio',
   'nav.skip': '跳到主要內容', 'nav.work': '作品', 'nav.services': '服務', 'nav.about': '關於創辦人', 'nav.contact': '聯絡我們', 'nav.menu': '選單',
 
   'hero.eyebrow': '獨立工作室・遊戲／App／網站',
   'hero.title': '<span class="nw"><em>點亮</em>每個日常時刻</span><span class="nw">的遊戲與 App。</span>',
   'hero.lead': 'Helios Studio 從企劃到開發，打造遊戲、手機 App 與網站。也為你的特別日子製作獨一無二的 App，例如讓賓客津津樂道的婚禮派對遊戲。',
   'hero.cta': '開始合作', 'hero.cta2': '看看作品',
-  'hero.f1': '項產品', 'hero.f2': '種語言：英文、日文、繁體中文', 'hero.f3': '年工程經驗',
+  'hero.f2': '種語言：英文、日文、繁體中文', 'hero.f3': '年工程經驗',
 
   'work.eyebrow': '產品', 'work.title': '我們正在做的東西',
-  'plat.title': '除了以上產品，我們也能開發：', 'plat.android': 'Android App', 'plat.windows': 'Windows 應用程式', 'plat.ios': 'iOS App', 'plat.unity': 'Unity 遊戲（PC・瀏覽器）', 'plat.web': '網站與 Web App',
+  'plat.title': '除了以上產品，我們也能開發：', 'plat.android': 'Android App', 'plat.windows': 'Windows 應用程式', 'plat.ios': 'iOS App', 'plat.unity': 'Unity 遊戲', 'plat.web': '網站與 Web App',
   'tag.dev': '開發中', 'tag.live': '已上線', 'tag.open': '接受委託',
 
   'p1.name': '魔界勇者', 'p1.kind': '3D 動作 RPG・Unity・PC / iOS / Android',
@@ -60,12 +60,6 @@ export default {
   'about.p1': '2020 年畢業於香港理工大學電子及資訊工程學系，畢業後於香港從事軟體開發工作，2024 年起以日本為據點。',
   'about.p2': '具備逾六年軟體開發經驗，專業領域涵蓋前端與後端開發，以及機器人與產業設備軟體。創立 Helios Studio，致力於開發自有遊戲與應用程式，並為客戶量身打造兼具創意與品質的客製化 App，讓每一個重要時刻更加難忘。',
   'about.lang': '語言', 'about.langs': '英文、日文、粵語、普通話',
-
-  'faq.eyebrow': '常見問題', 'faq.title': '大家常問的問題',
-  'q1.q': '製作需要多久？', 'q1.a': '婚禮或活動 App 通常需要 4〜8 週，大型 App 會分階段規劃。如果日期已經確定，請盡早與我們聯絡。',
-  'q2.q': '費用大概多少？', 'q2.a': '依功能而定。免費諮詢後我們會提供固定報價，不會有額外的意外費用。',
-  'q3.q': '日本以外的客戶也可以委託嗎？', 'q3.a': '可以。我們以英文、日文或中文遠端合作，客戶遍及日本、香港、台灣等地。',
-  'q4.q': '賓客需要安裝什麼嗎？', 'q4.a': '不需要。活動 App 在手機瀏覽器上就能使用，賓客只要掃 QR Code。',
 
   'ct.eyebrow': '聯絡我們', 'ct.title': '一起來做點什麼吧',
   'ct.sub': '告訴我們你的想法、日期與預算，我們通常會在兩個工作天內回覆。',
