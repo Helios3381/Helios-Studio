@@ -86,8 +86,8 @@ svg{fill:currentColor}
 .art{position:relative;aspect-ratio:16/9;display:grid;place-items:center;overflow:hidden}
 .art svg{width:100%;height:100%}
 .art img{width:100%;height:100%;object-fit:cover;object-position:top}
-.a-rpg{background:linear-gradient(160deg,#1e1b3a,#4c1d4f)}
-.a-trip{background:linear-gradient(160deg,#dff3ff,#fde7ef)}
+.a-rpg{background:#12071c}
+.a-trip{background:#2a6fb0}
 .a-wed{background:#f6dce3}
 .a-web{background:linear-gradient(160deg,#e0e7ff,#fff7ed)}
 .tag{position:absolute;top:12px;left:12px;padding:4px 10px;border-radius:999px;font:700 .75rem var(--body)}
