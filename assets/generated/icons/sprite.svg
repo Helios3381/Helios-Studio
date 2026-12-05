@@ -51,6 +51,24 @@
     </g>
   </symbol>
 
+
+  <!-- Founder avatar: navy crest tile with a gold sun and gloss -->
+  <symbol id="art-monogram" viewBox="0 0 400 400">
+    <defs>
+      <clipPath id="c-mono"><rect width="400" height="400" rx="32"/></clipPath>
+      <radialGradient id="g-mhalo" cx=".5" cy=".46" r=".5"><stop offset="0" stop-color="#f0cd7a" stop-opacity=".2"/><stop offset="1" stop-color="#f0cd7a" stop-opacity="0"/></radialGradient>
+    </defs>
+    <rect width="400" height="400" rx="32" fill="url(#g-navy)"/>
+    <circle cx="200" cy="200" r="190" fill="url(#g-mhalo)"/>
+    <use href="#i-glyph" x="-60" y="-60" width="520" height="520" fill="#e2b35e" opacity=".06"/>
+    <circle cx="200" cy="200" r="138" fill="none" stroke="url(#g-gold)" stroke-width="1.5" opacity=".7"/>
+    <circle cx="200" cy="200" r="128" fill="none" stroke="#e2b35e" stroke-opacity=".25" stroke-dasharray="2 7"/>
+    <use href="#i-glyph" x="110" y="110" width="180" height="180" fill="url(#g-gold)"/>
+    <circle cx="200" cy="200" r="26.7" fill="url(#g-spec)"/>
+    <path d="M0 32A32 32 0 0 1 32 0h336a32 32 0 0 1 32 32v118Q200 205 0 150z" fill="url(#g-gloss)"/>
+    <g clip-path="url(#c-mono)"><g class="hero-shine"><rect x="-60" y="-40" width="70" height="480" fill="url(#g-sweep)" transform="rotate(25 -25 200)"/></g></g>
+    <rect x="1" y="1" width="398" height="398" rx="31" fill="none" stroke="url(#g-edge)" stroke-width="2"/>
+  </symbol>
   <!-- Product art: RPG (night castle, moon and a sword) -->
   <symbol id="art-rpg" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice">
     <circle cx="250" cy="45" r="22" fill="#fde68a"/><circle cx="259" cy="40" r="20" fill="#2a2150"/>
