@@ -68,6 +68,9 @@ svg{fill:currentColor}
 .hero-orbit{transform-origin:200px 200px;animation:spin 24s linear infinite}
 .hero-shine{animation:shine 6s ease-in-out 1s infinite}
 @keyframes shine{0%{transform:translateX(0)}35%,100%{transform:translateX(380px)}}
+/* Avatar sweep: starts and ends fully outside the tile, so the loop never pauses on screen */
+.mono-shine{animation:mono-shine 4s cubic-bezier(.45,0,.25,1) .6s infinite}
+@keyframes mono-shine{0%{transform:translateX(0)}55%,100%{transform:translateX(700px)}}
 @keyframes spin{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 

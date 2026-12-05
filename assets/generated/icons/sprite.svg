@@ -66,7 +66,7 @@
     <use href="#i-glyph" x="110" y="110" width="180" height="180" fill="url(#g-gold)"/>
     <circle cx="200" cy="200" r="26.7" fill="url(#g-spec)"/>
     <path d="M0 32A32 32 0 0 1 32 0h336a32 32 0 0 1 32 32v118Q200 205 0 150z" fill="url(#g-gloss)"/>
-    <g clip-path="url(#c-mono)"><g class="hero-shine"><rect x="-60" y="-40" width="70" height="480" fill="url(#g-sweep)" transform="rotate(25 -25 200)"/></g></g>
+    <g clip-path="url(#c-mono)"><g class="mono-shine"><rect x="-175" y="-100" width="70" height="600" fill="url(#g-sweep)" transform="rotate(25 -140 200)"/></g></g>
     <rect x="1" y="1" width="398" height="398" rx="31" fill="none" stroke="url(#g-edge)" stroke-width="2"/>
   </symbol>
   <!-- Product art: RPG (night castle, moon and a sword) -->
