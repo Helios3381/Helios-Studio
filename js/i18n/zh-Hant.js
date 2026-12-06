@@ -22,7 +22,7 @@ export default {
   'p2.desc': '記錄在日本各地的旅行，去過的都道府縣會一個個填滿地圖。',
   'p2.b1': '記錄旅程、景點與住過的地方', 'p2.b2': '47 都道府縣的足跡地圖', 'p2.b3': '可從 OneNote 匯入、匯出到 OneNote',
 
-  'p3.name': '婚禮派對遊樂園', 'p3.kind': '客製委託・Web ＋ Unity', 'p3.img': 'assets/generated/video/wedding-promo-zh.jpg?v=2', 'case.img': 'assets/images/wedding-app.jpg?v=2', 'p3.alt': '婚禮派對遊樂園的首頁畫面',
+  'p3.name': '婚禮派對遊樂園', 'p3.kind': '客製委託・Web ＋ Unity', 'p3.img': 'assets/generated/video/wedding-promo-zh.jpg?v=3', 'case.img': 'assets/images/wedding-app.jpg?v=2', 'p3.alt': '婚禮派對遊樂園的首頁畫面',
   'p3.desc': '賓客用手機打開的婚禮 Web App：跑酷遊戲、有獎品的抽卡、即時祝福留言，還有照片沖印。',
   'p3.b1': '支援 100 人以上同時使用', 'p3.b2': '三種語言，附新人專用的管理畫面', 'p3.more': '閱讀案例 →',
 
@@ -41,7 +41,7 @@ export default {
 
   'case.eyebrow': '案例', 'case.title': '每位賓客都能一起玩的婚禮',
   'case.sub': '我們為一場 100 位以上賓客的婚禮，製作了掃 QR Code 就能打開的派對 Web App，不用安裝也不用註冊。',
-  'case.video': '觀看介紹影片', 'case.vsrc': 'assets/generated/video/wedding-promo-zh.mp4?v=2', 'case.vposter': 'assets/generated/video/wedding-promo-zh.jpg?v=2', 'case.valt': '婚禮派對遊樂園介紹影片',
+  'case.video': '觀看介紹影片', 'case.vsrc': 'assets/generated/video/wedding-promo-zh.mp4?v=3', 'case.vposter': 'assets/generated/video/wedding-promo-zh.jpg?v=3', 'case.valt': '婚禮派對遊樂園介紹影片',
   'case.cap': '婚禮派對遊樂園的首頁畫面',
   'c1.t': '集章活動', 'c1.d': '四個活動、四枚印章，集滿就能拿到加碼。',
   'c2.t': 'Unity 跑酷遊戲', 'c2.d': '附即時排行榜的 Unity 遊戲，前三名上台領獎。',

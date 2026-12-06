@@ -1,10 +1,11 @@
 // Renders the promo video for the wedding party app (web app + its Unity runner game "Love Run").
-// One 1280×720 H.264 MP4 (about 50 s, no audio) plus a poster JPEG per language.
+// One 1280×720 H.264 MP4 with AAC audio (about 54 s) plus a poster JPEG per language.
 //
 // Inputs:
 //   <shots>/<lang>-{home,home2,draw,wish,fort,photo,admin}.jpg  phone screenshots (tools/capture-app.swift; admin kept from the first capture)
 //   <rec>/<lang>/<clip>/NNNN.jpg                           1280×720 gameplay frames at 30 fps (Jumpman: AutoRec, "-autorec")
-// Usage: swift tools/make-promo.swift <en|ja|zh> tools/promo-shots <rec dir> assets/generated/video
+//   <wav>                                                   soundtrack from tools/make-promo-music.swift (optional, "-audio <wav>")
+// Usage: swift tools/make-promo.swift <en|ja|zh> tools/promo-shots <rec dir> assets/generated/video -audio <wav>
 //
 // Every screen uses sample couple names. The engagement clip starts after its stage banner has gone,
 // because the banner shows the real couple's engagement date and place. The game's title screen draws the names with a subset font that
@@ -26,14 +27,14 @@ let cs = CGColorSpace(name: CGColorSpace.sRGB)!
 struct Feature { let shot: String; let title: String; let line: String }
 struct Clip { let dir: String; let start: Int; let dur: Double; let caption: String }
 struct Copy {
-    let presents: String, title: String, tagline: String, features: [Feature]
+    let title: String, tagline: String, features: [Feature]
     let gameEyebrow: String, gameLine: String, clips: [Clip]
     let outro1: String, outro2: String, couple: String
     let serif: String, bold: String, regular: String
 }
 
 let COPY: [String: Copy] = [
-    "en": Copy(presents: "presents", title: "Wedding Party Game Park", tagline: "A wedding where every guest plays",
+    "en": Copy(title: "Wedding Party Game Park", tagline: "A wedding where every guest plays",
                features: [
                    Feature(shot: "home2", title: "Scan a QR code. That's it.", line: "No app, no sign-up. A stamp rally leads guests through the whole party."),
                    Feature(shot: "draw", title: "A card draw of memories", line: "Every card is a moment from the couple's story. Only three rare cards in the hall, same odds for all."),
@@ -49,11 +50,11 @@ let COPY: [String: Copy] = [
                    Clip(dir: "03_taipei", start: 0, dur: 2.6, caption: "Seven stages: Hong Kong, Taipei, Nagoya, Kinmen…"),
                    Clip(dir: "04_proposal", start: 120, dur: 3.4, caption: "The couple's own story along the way: the proposal"),
                    Clip(dir: "06_engagement", start: 162, dur: 2.6, caption: "…the engagement tea ceremony"),
-                   Clip(dir: "07_finale", start: 90, dur: 3.6, caption: "…and the wedding. Live leaderboard: the top three go on stage")
+                   Clip(dir: "07_finale", start: 90, dur: 4.06, caption: "…and the wedding. Live leaderboard: the top three go on stage")
                ],
                outro1: "Make your special day unforgettable.", outro2: "Custom apps and games by Helios Studio",
                couple: "Daniel & Emily", serif: "Baskerville-SemiBold", bold: "AvenirNext-Bold", regular: "AvenirNext-Medium"),
-    "ja": Copy(presents: "提供", title: "結婚式パーティーゲーム", tagline: "ゲスト全員が遊べる結婚式",
+    "ja": Copy(title: "結婚式パーティーゲーム", tagline: "ゲスト全員が遊べる結婚式",
                features: [
                    Feature(shot: "home2", title: "QR コードを読み取るだけ", line: "アプリもアカウント登録も不要。スタンプラリーでパーティーをめぐります。"),
                    Feature(shot: "draw", title: "思い出のカードガチャ", line: "どのカードもふたりの思い出のひとコマ。レアカードは会場で 3 枚だけ、確率は全員同じ。"),
@@ -69,11 +70,11 @@ let COPY: [String: Copy] = [
                    Clip(dir: "03_taipei", start: 0, dur: 2.6, caption: "香港、台北、名古屋、金門……全 7 ステージ"),
                    Clip(dir: "04_proposal", start: 120, dur: 3.4, caption: "道中にはふたりの物語。プロポーズ"),
                    Clip(dir: "06_engagement", start: 162, dur: 2.6, caption: "結納（文定）の甘いお茶"),
-                   Clip(dir: "07_finale", start: 90, dur: 3.6, caption: "そして結婚式へ。ランキング上位 3 名はステージで表彰")
+                   Clip(dir: "07_finale", start: 90, dur: 4.06, caption: "そして結婚式へ。ランキング上位 3 名はステージで表彰")
                ],
                outro1: "特別な一日を、忘れられない思い出に。", outro2: "オーダーメイドのアプリとゲームは Helios Studio へ",
                couple: "健太 & 美咲", serif: "HiraMinProN-W6", bold: "HiraginoSans-W7", regular: "HiraginoSans-W5"),
-    "zh": Copy(presents: "榮譽出品", title: "婚禮派對遊樂園", tagline: "每位賓客都能一起玩的婚禮",
+    "zh": Copy(title: "婚禮派對遊樂園", tagline: "每位賓客都能一起玩的婚禮",
                features: [
                    Feature(shot: "home2", title: "掃 QR Code 就能玩", line: "不用安裝、不用註冊，集章活動帶著賓客玩遍整場派對。"),
                    Feature(shot: "draw", title: "回憶抽抽卡", line: "每張卡都是新人的一段回憶。全場只有三張稀有卡，每位賓客機率相同。"),
@@ -89,7 +90,7 @@ let COPY: [String: Copy] = [
                    Clip(dir: "03_taipei", start: 0, dur: 2.6, caption: "香港、台北、名古屋、金門……共七關"),
                    Clip(dir: "04_proposal", start: 120, dur: 3.4, caption: "沿途重現兩人的愛情故事：求婚"),
                    Clip(dir: "06_engagement", start: 162, dur: 2.6, caption: "文定奉甜茶"),
-                   Clip(dir: "07_finale", start: 90, dur: 3.6, caption: "最後抵達婚禮會場！排行榜即時更新，前三名上台領獎")
+                   Clip(dir: "07_finale", start: 90, dur: 4.06, caption: "最後抵達婚禮會場！排行榜即時更新，前三名上台領獎")
                ],
                outro1: "讓你的大日子，成為難忘的回憶。", outro2: "客製化 App 與遊戲，就找 Helios Studio",
                couple: "家豪 & 雅婷", serif: "STSongti-TC-Bold", bold: "PingFangTC-Semibold", regular: "PingFangTC-Medium")
@@ -122,6 +123,7 @@ let EXT: CGGradientDrawingOptions = [.drawsBeforeStartLocation, .drawsAfterEndLo
 
 // --- Helpers ---
 func clamp(_ x: Double) -> Double { min(1, max(0, x)) }
+func smooth(_ e0: Double, _ e1: Double, _ x: Double) -> Double { let t = clamp((x - e0) / (e1 - e0)); return t * t * (3 - 2 * t) }
 func ease(_ x: Double) -> Double { let t = clamp(x); return 1 - pow(1 - t, 3) }
 func easeInOut(_ x: Double) -> Double { let t = clamp(x); return t < 0.5 ? 4 * t * t * t : 1 - pow(-2 * t + 2, 3) / 2 }
 /// 0→1 over [a, a+d] with ease-out, used for fade/slide-ins
@@ -336,7 +338,7 @@ func nameChip(_ ctx: CGContext, frame: CGRect, scale: CGFloat) {
 }
 
 // --- Timeline ---
-let INTRO = 3.4, TITLE = 4.2, FEAT = 3.6, CHAPTER = 2.6, OUTRO = 5.0, FADE = 0.45
+let INTRO = 2.7, TITLE = 4.2, FEAT = 3.6, CHAPTER = 2.6, OUTRO = 5.0, FADE = 0.45
 let featStart = INTRO + TITLE
 let chapterStart = featStart + Double(copy.features.count) * FEAT
 let clipsStart = chapterStart + CHAPTER
@@ -354,11 +356,11 @@ func sceneAlpha(_ t: Double, _ start: Double, _ dur: Double) -> CGFloat {
     CGFloat(min(clamp((t - start) / FADE), clamp((start + dur - t) / FADE)))
 }
 
+/// Timed to the logo sting (Jumpman IntroSplash): emblem from 0.15 s, settled by 0.58 s, light sweep at 1.05 s, fade 2.2-2.7 s
 func drawIntro(_ ctx: CGContext, _ t: Double, _ a: CGFloat) {
-    let p = prog(t, 0.1, 1.0)
-    logo(ctx, CGPoint(x: 640, y: 430 + 12 * (1 - p)), 132 * CGFloat(0.9 + 0.1 * p), alpha: a * CGFloat(p), sweep: (t - 0.9) / 1.1)
-    goldLine(ctx, "Helios Studio", "AvenirNext-DemiBold", 54, cx: 640, y: 262, alpha: a * CGFloat(prog(t, 0.7)), tracking: 1)
-    textTop(ctx, copy.presents, copy.regular, 22, hex("#c9cfdd"), x: 0, top: 228, width: CGFloat(W), align: .center, alpha: a * CGFloat(prog(t, 1.3)))
+    let p = prog(t, 0.15, 0.43)
+    logo(ctx, CGPoint(x: 640, y: 410 + 12 * (1 - p)), 132 * CGFloat(0.9 + 0.1 * p), alpha: a * CGFloat(p), sweep: (t - 1.05) / 0.8)
+    goldLine(ctx, "Helios Studio", "AvenirNext-DemiBold", 54, cx: 640, y: 248, alpha: a * CGFloat(prog(t, 0.6)), tracking: 1)
 }
 
 func drawTitle(_ ctx: CGContext, _ t: Double, _ a: CGFloat) {
@@ -424,7 +426,7 @@ func drawClip(_ ctx: CGContext, _ t: Double, _ a: CGFloat, _ c: Clip, first: Boo
 }
 
 func drawOutro(_ ctx: CGContext, _ t: Double, _ a: CGFloat) {
-    logo(ctx, CGPoint(x: 640, y: 560), 96, alpha: a * CGFloat(prog(t, 0.1)), sweep: (t - 0.6) / 1.1)
+    logo(ctx, CGPoint(x: 640, y: 560), 96, alpha: a * CGFloat(prog(t, 0.15, 0.43)), sweep: (t - 1.05) / 0.8)
     textTop(ctx, copy.outro1, copy.serif, 42, hex("#ffffff"), x: 60, top: 482, width: CGFloat(W) - 120, align: .center, alpha: a * CGFloat(prog(t, 0.3)))
     textTop(ctx, copy.outro2, copy.regular, 26, GOLD, x: 60, top: 414, width: CGFloat(W) - 120, align: .center, alpha: a * CGFloat(prog(t, 0.7)))
     textTop(ctx, LANGS_LINE, copy.regular, 20, hex("#aab2c5"), x: 60, top: 366, width: CGFloat(W) - 120, align: .center, alpha: a * CGFloat(prog(t, 1.0)))
@@ -449,7 +451,7 @@ func render(_ ctx: CGContext, _ t: Double) {
         creamBackground(ctx, t)
         ctx.endTransparencyLayer(); ctx.restoreGState()
     }
-    if t < INTRO + FADE { drawIntro(ctx, t, sceneAlpha(t, -1, INTRO + 1)) }
+    if t < INTRO { drawIntro(ctx, t, CGFloat(1 - smooth(2.2, 2.7, t))) }
     if t > INTRO - FADE && t < featStart + FADE { drawTitle(ctx, t - INTRO, sceneAlpha(t, INTRO, TITLE)) }
     for i in 0..<copy.features.count {
         let s = featStart + Double(i) * FEAT
@@ -469,7 +471,7 @@ func render(_ ctx: CGContext, _ t: Double) {
         }
         s += c.dur
     }
-    if t > outroStart - FADE { drawOutro(ctx, t - outroStart, CGFloat(clamp((t - outroStart + FADE) / (2 * FADE)))) }
+    if t > outroStart - FADE { drawOutro(ctx, t - outroStart, CGFloat(clamp((t - outroStart + FADE) / FADE))) }
 }
 
 // --- Encode ---
@@ -485,6 +487,51 @@ let adaptor = AVAssetWriterInputPixelBufferAdaptor(assetWriterInput: input, sour
     kCVPixelBufferPixelFormatTypeKey as String: kCVPixelFormatType_32ARGB, kCVPixelBufferWidthKey as String: W, kCVPixelBufferHeightKey as String: H
 ])
 writer.add(input)
+
+// Soundtrack: 16-bit stereo 44.1 kHz WAV, encoded to AAC and interleaved with the video frames
+let AUDIO_RATE = 44100
+let audioPCM: [Int16] = {
+    guard let i = args.firstIndex(of: "-audio"), i + 1 < args.count else { return [] }
+    let d = try! Data(contentsOf: URL(fileURLWithPath: args[i + 1]))
+    var o = 12
+    while o + 8 <= d.count {
+        let id = String(data: d[o..<o + 4], encoding: .ascii)
+        let size = Int(d[o + 4..<o + 8].withUnsafeBytes { $0.loadUnaligned(as: UInt32.self) })
+        if id == "data" { return d[o + 8..<o + 8 + size].withUnsafeBytes { Array($0.bindMemory(to: Int16.self)) } }
+        o += 8 + size
+    }
+    fatalError("no data chunk in \(args[i + 1])")
+}()
+var asbd = AudioStreamBasicDescription(mSampleRate: Float64(AUDIO_RATE), mFormatID: kAudioFormatLinearPCM,
+                                       mFormatFlags: kLinearPCMFormatFlagIsSignedInteger | kLinearPCMFormatFlagIsPacked,
+                                       mBytesPerPacket: 4, mFramesPerPacket: 1, mBytesPerFrame: 4, mChannelsPerFrame: 2, mBitsPerChannel: 16, mReserved: 0)
+var audioFormat: CMAudioFormatDescription?
+CMAudioFormatDescriptionCreate(allocator: nil, asbd: &asbd, layoutSize: 0, layout: nil, magicCookieSize: 0, magicCookie: nil, extensions: nil, formatDescriptionOut: &audioFormat)
+let audioInput: AVAssetWriterInput? = audioPCM.isEmpty ? nil : AVAssetWriterInput(mediaType: .audio, outputSettings: [
+    AVFormatIDKey: kAudioFormatMPEG4AAC, AVSampleRateKey: AUDIO_RATE, AVNumberOfChannelsKey: 2, AVEncoderBitRateKey: 160_000
+], sourceFormatHint: audioFormat)
+if let a = audioInput { a.expectsMediaDataInRealTime = false; writer.add(a) }
+var audioPos = 0, audioDone = false
+let audioFrames = audioPCM.count / 2
+/// Appends soundtrack frames up to `limit` while the audio input accepts them
+func appendAudio(upTo limit: Int) {
+    guard let a = audioInput else { return }
+    while audioPos < min(limit, audioFrames) && a.isReadyForMoreMediaData {
+        let n = min(4096, min(limit, audioFrames) - audioPos), bytes = n * 4
+        var block: CMBlockBuffer?
+        CMBlockBufferCreateWithMemoryBlock(allocator: nil, memoryBlock: nil, blockLength: bytes, blockAllocator: nil, customBlockSource: nil,
+                                           offsetToData: 0, dataLength: bytes, flags: 0, blockBufferOut: &block)
+        audioPCM.withUnsafeBytes { raw in _ = CMBlockBufferReplaceDataBytes(with: raw.baseAddress! + audioPos * 4, blockBuffer: block!, offsetIntoDestination: 0, dataLength: bytes) }
+        var sb: CMSampleBuffer?
+        CMAudioSampleBufferCreateReadyWithPacketDescriptions(allocator: nil, dataBuffer: block!, formatDescription: audioFormat!, sampleCount: n,
+                                                             presentationTimeStamp: CMTime(value: CMTimeValue(audioPos), timescale: CMTimeScale(AUDIO_RATE)),
+                                                             packetDescriptions: nil, sampleBufferOut: &sb)
+        a.append(sb!)
+        audioPos += n
+    }
+    // The writer keeps waiting for more audio until the input is finished, which would stall the video input
+    if audioPos >= audioFrames && !audioDone { a.markAsFinished(); audioDone = true }
+}
 writer.startWriting(); writer.startSession(atSourceTime: .zero)
 
 // Optional "-frames t1,t2,…": write those moments as JPEGs next to the video instead of encoding (for checking)
@@ -506,7 +553,14 @@ if !checkTimes.isEmpty {
 let frames = Int(total * Double(FPS))
 let posterFrame = Int((INTRO + TITLE * 0.8) * Double(FPS))
 for i in 0..<frames {
-    while !input.isReadyForMoreMediaData { Thread.sleep(forTimeInterval: 0.002) }
+    // Keep the audio about half a second ahead of the video so the writer can interleave them
+    let audioLimit = Int(Double(i + 15) / Double(FPS) * Double(AUDIO_RATE))
+    appendAudio(upTo: audioLimit)
+    // A blocked video input means the writer wants audio first, so feed audio past the limit until video is accepted again
+    while !input.isReadyForMoreMediaData {
+        if writer.status == .failed { fatalError("writer failed: \(String(describing: writer.error))") }
+        appendAudio(upTo: audioFrames); Thread.sleep(forTimeInterval: 0.002)
+    }
     var pb: CVPixelBuffer?
     CVPixelBufferPoolCreatePixelBuffer(nil, adaptor.pixelBufferPool!, &pb)
     guard let buf = pb else { fatalError("no pixel buffer") }
@@ -521,6 +575,11 @@ for i in 0..<frames {
     adaptor.append(buf, withPresentationTime: CMTime(value: CMTimeValue(i), timescale: FPS))
 }
 input.markAsFinished()
+while audioInput != nil && audioPos < audioFrames {
+    if writer.status == .failed { fatalError("writer failed: \(String(describing: writer.error))") }
+    appendAudio(upTo: audioFrames); Thread.sleep(forTimeInterval: 0.002)
+}
+if !audioDone { audioInput?.markAsFinished() }
 let done = DispatchSemaphore(value: 0)
 writer.finishWriting { done.signal() }
 done.wait()
