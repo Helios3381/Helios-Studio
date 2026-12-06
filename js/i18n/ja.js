@@ -27,6 +27,9 @@ export default {
   'p3.desc': 'ゲストがスマホで開く結婚式の Web アプリ。ランゲーム、景品つきカードガチャ、リアルタイムのメッセージ、写真プリントまで。',
   'p3.b1': '100 人以上の同時アクセスに対応', 'p3.b2': '3 か国語対応、新郎新婦用の管理画面つき', 'p3.more': '事例を読む →',
 
+  'p5.name': '結婚式の招待状サイト', 'p5.kind': 'オーダーメイド・Web', 'p5.img': 'assets/generated/video/invite-promo-ja.jpg', 'p5.alt': '結婚式の招待状サイトの紹介ムービー',
+  'p5.desc': '本物の封筒のように開くオンライン招待状。名前と日付、カウントダウン、写真ギャラリー、会場案内とカレンダー登録、出欠フォームまで。',
+  'p5.b1': '3 か国語対応、旧暦の日付も表示', 'p5.b2': '当日はパーティーゲームへご案内', 'p5.more': 'ムービーを見る →',
   'p4.name': 'Web サイト・Web アプリ', 'p4.kind': 'Web サイト・Web アプリ・クラウド',
   'p4.desc': 'スマホで見やすく、軽い Web サイトと Web アプリ。招待状やイベントページから、クラウドにデータを保存する業務ツールまで。',
   'p4.b1': '結婚式の招待状サイト、このサイト', 'p4.b2': 'リアルタイムのデータ、ログイン、管理画面',
@@ -43,6 +46,8 @@ export default {
   'case.eyebrow': '事例', 'case.title': 'ゲスト全員が遊べる結婚式',
   'case.sub': '100 人以上が集まる結婚式のために、QR コードを読み取るだけで開けるパーティー用 Web アプリを作りました。インストールも会員登録も不要です。',
   'case.video': '紹介ムービーを見る', 'case.vsrc': 'assets/generated/video/wedding-promo-ja.mp4?v=3', 'case.vposter': 'assets/generated/video/wedding-promo-ja.jpg?v=3', 'case.valt': '結婚式パーティーゲームの紹介ムービー',
+  'inv.video': '招待状 ― 結婚式セットのもう半分', 'inv.sub': '式の前にはゲストに招待状サイトをお届けします。封筒を開けて、会場を確かめ、出欠を返信。当日はそこからパーティーアプリへ。',
+  'inv.vsrc': 'assets/generated/video/invite-promo-ja.mp4', 'inv.vposter': 'assets/generated/video/invite-promo-ja.jpg', 'inv.valt': '結婚式の招待状サイトの紹介ムービー',
   'case.cap': '結婚式パーティーゲームのホーム画面',
   'c1.t': 'スタンプラリー', 'c1.d': '4 つの遊びで 4 つのスタンプ。全部そろうとボーナスがもらえます。',
   'c2.t': 'Unity のランゲーム', 'c2.d': 'リアルタイムのランキングつき Unity ゲーム。上位 3 名はステージで表彰。',

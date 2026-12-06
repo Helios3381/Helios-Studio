@@ -8,15 +8,18 @@
 //           bars 11-17 gameplay: the same theme with a light beat, bass and plucked arpeggios
 //  49.16 s  the logo sting again for the outro logo, then a soft closing chord
 // The cue times must match the timeline in tools/make-promo.swift.
-// Usage: swift tools/make-promo-music.swift <out.wav>
+// With "-invite" it writes the shorter cut for the invitation video (tools/make-invite-promo.swift):
+// the logo sting, bars 0-9 only (no game build-up or groove), then the outro sting at 28.50 s; 33.50 s in all.
+// Usage: swift tools/make-promo-music.swift <out.wav> [-invite]
 import Foundation
 
 let RATE = 44100
-let TOTAL = 54.16
+let INVITE = CommandLine.arguments.contains("-invite")
 let MUSIC_START = 2.7
 let BAR = 2.58                       // 4 beats at ~93 BPM
 let BEAT = BAR / 4
-let OUTRO = 49.16
+let OUTRO = INVITE ? MUSIC_START + 10 * BAR : 49.16
+let TOTAL = OUTRO + 5.0
 let N = Int(TOTAL * Double(RATE))
 let TAU = 2 * Double.pi
 
@@ -216,8 +219,8 @@ for (bar, beat, m, beats) in MELODY {
     }
 }
 
-// Bar 10: build-up into the game (Em - A)
-do {
+// Bar 10: build-up into the game (Em - A); the invitation cut goes straight to the outro instead
+if !INVITE {
     let t0 = barTime(10)
     pad(t0, [64, 67, 71], len: BAR / 2, vel: 1)
     pad(t0 + BAR / 2, [64, 69, 73], len: BAR / 2, vel: 1.1)
@@ -227,7 +230,7 @@ do {
 }
 
 // Bars 11-17: gameplay groove
-for b in 11..<18 {
+for b in 11..<18 where !INVITE {
     let c = CHORDS[(b - 11) % 4], t0 = barTime(Double(b))
     let last = b == 17
     pad(t0, c, len: BAR, vel: 0.8)
@@ -243,13 +246,13 @@ for b in 11..<18 {
     for k in 0..<8 { pluck(t0 + Double(k) * BEAT / 2, arp[k % 4], vel: 0.9, pan: k % 2 == 0 ? -0.35 : 0.35) }
     if last { break }
 }
-for (bar, beat, m, beats) in MELODY where bar < 6 {
+for (bar, beat, m, beats) in MELODY where bar < 6 && !INVITE {
     let b = 11 + bar
     bell(barTime(Double(b)) + beat * BEAT, Double(m), len: beats * BEAT, vel: 0.95, pan: -0.1)
     piano(barTime(Double(b)) + beat * BEAT, Double(m) - 12, vel: 0.55, pan: 0.2)
 }
 // Last game bar lands on D and lets it ring into the outro
-piano(barTime(17), 74, vel: 0.8); piano(barTime(17), 78, vel: 0.7); piano(barTime(17), 81, vel: 0.7)
+if !INVITE { piano(barTime(17), 74, vel: 0.8); piano(barTime(17), 78, vel: 0.7); piano(barTime(17), 81, vel: 0.7) }
 
 // Music fades out just before the outro logo, so the sting is heard on its own
 let fadeA = Int((OUTRO - 0.7) * Double(RATE)), fadeB = Int((OUTRO - 0.05) * Double(RATE))

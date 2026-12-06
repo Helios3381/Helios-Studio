@@ -27,6 +27,9 @@ export default {
   'p3.desc': '賓客用手機打開的婚禮 Web App：跑酷遊戲、有獎品的抽卡、即時祝福留言，還有照片沖印。',
   'p3.b1': '支援 100 人以上同時使用', 'p3.b2': '三種語言，附新人專用的管理畫面', 'p3.more': '閱讀案例 →',
 
+  'p5.name': '婚禮邀請函網站', 'p5.kind': '客製委託・Web', 'p5.img': 'assets/generated/video/invite-promo-zh.jpg', 'p5.alt': '婚禮邀請函網站介紹影片',
+  'p5.desc': '像真的信封一樣打開的線上喜帖：新人名字與日期、倒數、相簿、會場資訊與行事曆、出席回覆表單。',
+  'p5.b1': '三種語言，並顯示農曆日期', 'p5.b2': '婚禮當天直接帶賓客進入派對遊樂園', 'p5.more': '觀看影片 →',
   'p4.name': '網站與 Web App', 'p4.kind': '網站・Web App・雲端',
   'p4.desc': '在手機上也好看又快速的網站與 Web App，從喜帖、活動頁面到把資料存到雲端的小型業務工具。',
   'p4.b1': '婚禮喜帖網站、本網站', 'p4.b2': '即時資料、登入與管理畫面',
@@ -43,6 +46,8 @@ export default {
   'case.eyebrow': '案例', 'case.title': '每位賓客都能一起玩的婚禮',
   'case.sub': '我們為一場 100 位以上賓客的婚禮，製作了掃 QR Code 就能打開的派對 Web App，不用安裝也不用註冊。',
   'case.video': '觀看介紹影片', 'case.vsrc': 'assets/generated/video/wedding-promo-zh.mp4?v=3', 'case.vposter': 'assets/generated/video/wedding-promo-zh.jpg?v=3', 'case.valt': '婚禮派對遊樂園介紹影片',
+  'inv.video': '喜帖：婚禮套組的另一半', 'inv.sub': '婚禮前，賓客會收到喜帖網站：打開信封、查看會場、回覆出席。婚禮當天，再從這裡進入派對 App。',
+  'inv.vsrc': 'assets/generated/video/invite-promo-zh.mp4', 'inv.vposter': 'assets/generated/video/invite-promo-zh.jpg', 'inv.valt': '婚禮邀請函網站介紹影片',
   'case.cap': '婚禮派對遊樂園的首頁畫面',
   'c1.t': '集章活動', 'c1.d': '四個活動、四枚印章，集滿就能拿到加碼。',
   'c2.t': 'Unity 跑酷遊戲', 'c2.d': '附即時排行榜的 Unity 遊戲，前三名上台領獎。',

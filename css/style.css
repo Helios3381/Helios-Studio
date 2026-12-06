@@ -105,7 +105,7 @@ svg{fill:currentColor}
 .art img{width:100%;height:100%;object-fit:cover;object-position:top}
 .a-rpg{background:#12071c}
 .a-trip{background:#2a6fb0}
-.a-wed{background:#f6dce3}
+.a-wed,.a-inv{background:#f6dce3}
 .a-web{background:linear-gradient(160deg,#e0e7ff,#fff7ed)}
 /* Status tags: dark glass with gold text so they sit well on any artwork */
 .tag{position:absolute;top:14px;left:14px;display:inline-flex;align-items:center;gap:7px;padding:5px 12px;border-radius:999px;background:rgba(11,15,26,.62);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid rgba(240,205,122,.45);color:#f0cd7a;font:600 .72rem var(--body);letter-spacing:.12em;text-transform:uppercase}
@@ -198,7 +198,7 @@ svg{fill:currentColor}
   .ct-head{gap:8px}.ct-head .lio{width:104px;margin:-8px -8px 0 0}
 }
 @media (max-width:340px){.brand span{display:none}}
-.a-wed .tag{top:auto;bottom:14px}
+.a-wed .tag,.a-inv .tag{top:auto;bottom:14px}
 
 /* --- Platforms we build for (under the product cards) --- */
 .plats{margin-top:36px;padding:24px 28px;border:1px solid var(--line);border-radius:var(--r);background:color-mix(in srgb,var(--card) 60%,transparent)}
@@ -213,4 +213,8 @@ svg{fill:currentColor}
 .promo video{display:block;width:100%;aspect-ratio:16/9;border-radius:var(--r);background:var(--night);box-shadow:var(--shadow),0 0 0 1px rgba(226,179,94,.3)}
 
 /* The wedding card shows the promo video's 16:9 title frame, so centre it */
-.a-wed img{object-position:center}
+.a-wed img,.a-inv img{object-position:center}
+/* Five cards: the last one spans both columns, with its art beside the text on wide screens */
+.cards>.card:last-child:nth-child(odd){grid-column:1/-1}
+@media (min-width:761px){.cards>.card:last-child:nth-child(odd){flex-direction:row}.cards>.card:last-child:nth-child(odd) .art{flex:0 0 50%;aspect-ratio:auto;min-height:280px}}
+.promo .sub{margin:-6px 0 22px}
