@@ -1,18 +1,11 @@
 // --- Entry point: icons, language, menu, scroll effects, contact form ---
 import { COPYRIGHT, CONTACT_EMAIL } from './config.js';
 import { initI18n, t, setLang } from './i18n.js';
+import { loadSprite } from './sprite.js';
 
 const $ = id => document.getElementById(id);
 
-// Icons and illustrations are SVG symbols in the generated assets folder; once inserted, <use href="#…"> works
-fetch('assets/generated/icons/sprite.svg').then(r => r.text()).then(svg => {
-  const box = document.createElement('div');
-  // Not display:none — gradients inside hidden symbols would stop rendering
-  box.style.cssText = 'position:absolute;width:0;height:0;overflow:hidden';
-  box.setAttribute('aria-hidden', 'true');
-  box.innerHTML = svg;
-  document.body.prepend(box);
-}).catch(e => console.warn('[sprite]', e));
+loadSprite();
 
 $('copyright').textContent = COPYRIGHT;
 initI18n();

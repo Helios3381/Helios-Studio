@@ -6,6 +6,7 @@ export default {
   'hero.eyebrow': 'インディースタジオ・ゲーム／アプリ／Web',
   'hero.title': '<span class="nw">毎日のひとときを</span><span class="nw"><em>照らす</em>、</span><span class="nw">ゲームとアプリを。</span>',
   'hero.lead': 'Helios Studio は、ゲーム・スマホアプリ・Web サイトを企画から開発まで手がけるスタジオです。結婚式のゲームのように、特別な一日のための「世界にひとつのアプリ」もお作りします。',
+  'nf.title': 'ページが見つかりません', 'nf.text': 'リンクが間違っているか、ページが移動した可能性があります。', 'nf.home': 'ホームに戻る',
   'hero.cta': '制作を相談する', 'hero.cta2': '制作物を見る',
   'hero.f2': '言語に対応：英語・日本語・繁体字中国語', 'hero.f3': '年のエンジニア経験',
 

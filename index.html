@@ -5,8 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Helios Studio</title>
 <meta name="description" content="Helios Studio is an independent studio building games, mobile apps and websites, and taking custom commissions such as wedding party games. English, 日本語, 繁體中文.">
-<meta name="theme-color" content="#fbf6ee" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0f1420" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#0a0a0b">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Helios Studio">
 <meta property="og:description" content="Games, apps and custom commissions in English, Japanese and Traditional Chinese.">
@@ -16,7 +15,7 @@
 <link rel="icon" type="image/svg+xml" href="assets/generated/icons/favicon.svg?v=2">
 <link rel="apple-touch-icon" href="assets/generated/icons/apple-touch-icon.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 <script type="module" src="js/main.js"></script>
 </head>
@@ -61,6 +60,7 @@
       </div>
       <div class="sun-art" aria-hidden="true">
         <svg viewBox="0 0 400 400"><use href="#art-sun"/></svg>
+        <img class="lio" src="assets/generated/mascot/lio-wave.svg" alt="" width="400" height="400">
       </div>
     </div>
   </section>
@@ -227,9 +227,14 @@
   <!-- --- Contact --- -->
   <section class="sec contact" id="contact">
     <div class="wrap narrow">
-      <p class="eyebrow" data-i18n="ct.eyebrow">Contact</p>
-      <h2 data-i18n="ct.title">Let's make something together</h2>
-      <p class="sub" data-i18n="ct.sub">Tell us about your idea, your date and your budget. We usually reply within two business days.</p>
+      <div class="ct-head">
+        <div>
+          <p class="eyebrow" data-i18n="ct.eyebrow">Contact</p>
+          <h2 data-i18n="ct.title">Let's make something together</h2>
+          <p class="sub" data-i18n="ct.sub">Tell us about your idea, your date and your budget. We usually reply within two business days.</p>
+        </div>
+        <img class="lio" src="assets/generated/mascot/lio-cheer.svg" alt="" width="400" height="400" loading="lazy">
+      </div>
       <form class="form" id="cf" novalidate>
         <label><span data-i18n="ct.name">Name</span><input name="name" autocomplete="name" required></label>
         <label><span data-i18n="ct.type">What would you like to make?</span>

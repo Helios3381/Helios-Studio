@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>
+  // GitHub Pages serves this page for any missing path (even /Helios-Studio/a/b/), so resolve assets from the site root, not the requested folder
+  (function () {
+    var root = location.hostname.endsWith('github.io') ? '/' + location.pathname.split('/')[1] + '/' : '/';
+    var b = document.createElement('base'); b.href = root; document.head.appendChild(b);
+  })();
+</script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Page not found · Helios Studio</title>
+<meta name="theme-color" content="#0a0a0b">
+<link rel="icon" type="image/svg+xml" href="assets/generated/icons/favicon.svg?v=2">
+<link rel="apple-touch-icon" href="assets/generated/icons/apple-touch-icon.png?v=2">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script type="module" src="js/notfound.js"></script>
+</head>
+<body>
+<!-- English is the source text; js/i18n/ja.js and zh-Hant.js replace it by data-i18n key -->
+<header class="top" id="top">
+  <div class="wrap bar">
+    <a class="brand" href="./" aria-label="Helios Studio">
+      <svg class="mark" aria-hidden="true"><use href="#i-logo"/></svg><span>Helios <b>Studio</b></span>
+    </a>
+    <div class="langs" role="group" aria-label="Language">
+      <button data-lang="en">EN</button><button data-lang="ja">日本語</button><button data-lang="zh-Hant">繁中</button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="sec nf">
+  <div class="wrap narrow">
+    <img class="lio" src="assets/generated/mascot/lio-oops.svg" alt="" width="400" height="400">
+    <p class="eyebrow">404</p>
+    <h1 data-i18n="nf.title">Page not found</h1>
+    <p class="sub" data-i18n="nf.text">The link may be wrong, or the page may have moved.</p>
+    <div class="actions">
+      <a class="btn" href="./" data-i18n="nf.home">Back to home</a>
+      <a class="btn ghost" href="./#work" data-i18n="hero.cta2">See our work</a>
+    </div>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <a class="brand" href="./"><svg class="mark" aria-hidden="true"><use href="#i-logo"/></svg><span>Helios <b>Studio</b></span></a>
+    <p id="copyright"></p>
+  </div>
+</footer>
+</body>
+</html>

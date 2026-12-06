@@ -6,6 +6,7 @@ export default {
   'hero.eyebrow': '獨立工作室・遊戲／App／網站',
   'hero.title': '<span class="nw"><em>點亮</em>每個日常時刻</span><span class="nw">的遊戲與 App。</span>',
   'hero.lead': 'Helios Studio 從企劃到開發，打造遊戲、手機 App 與網站。也為你的特別日子製作獨一無二的 App，例如讓賓客津津樂道的婚禮派對遊戲。',
+  'nf.title': '找不到這個頁面', 'nf.text': '可能是連結有誤，或頁面已經搬家了。', 'nf.home': '回到首頁',
   'hero.cta': '開始合作', 'hero.cta2': '看看作品',
   'hero.f2': '種語言：英文、日文、繁體中文', 'hero.f3': '年工程經驗',
 
