@@ -43,11 +43,11 @@ let COPY: [String: Copy] = [
                    Feature(shot: "photo", title: "Photo prints by mail", line: "Each guest picks a photo. It is printed and mailed after the wedding."),
                    Feature(shot: "admin", title: "An admin console for the couple", line: "Guests online, prizes and data, all on one screen.")
                ],
-               gameEyebrow: "A Unity 3D game inside the app", gameLine: "Run with the couple from Hong Kong to the wedding hall",
+               gameEyebrow: "A Unity 3D game inside the app", gameLine: "Run with the couple all the way to the wedding hall",
                clips: [
                    Clip(dir: "01_title", start: 0, dur: 2.4, caption: "Plays right in the browser. Nothing to install."),
                    Clip(dir: "02_hongkong", start: 30, dur: 3.0, caption: "Tap to jump, hold to jump higher, swipe down to slide"),
-                   Clip(dir: "03_taipei", start: 0, dur: 2.6, caption: "Seven stages: Hong Kong, Taipei, Nagoya, Kinmen…"),
+                   Clip(dir: "03_taipei", start: 0, dur: 2.6, caption: "Seven stages, built from the couple's own story"),
                    Clip(dir: "04_proposal", start: 120, dur: 3.4, caption: "The couple's own story along the way: the proposal"),
                    Clip(dir: "06_engagement", start: 162, dur: 2.6, caption: "…the engagement tea ceremony"),
                    Clip(dir: "07_finale", start: 90, dur: 4.06, caption: "…and the wedding. Live leaderboard: the top three go on stage")
@@ -63,11 +63,11 @@ let COPY: [String: Copy] = [
                    Feature(shot: "photo", title: "写真をプリントして郵送", line: "ゲストが選んだ 1 枚を、式のあとにプリントしてお届けします。"),
                    Feature(shot: "admin", title: "新郎新婦のための管理画面", line: "オンラインのゲスト、景品、データをひとつの画面で。")
                ],
-               gameEyebrow: "アプリの中の Unity 3D ゲーム", gameLine: "ふたりといっしょに、香港から結婚式場まで駆け抜けよう",
+               gameEyebrow: "アプリの中の Unity 3D ゲーム", gameLine: "ふたりといっしょに、結婚式場まで駆け抜けよう",
                clips: [
                    Clip(dir: "01_title", start: 0, dur: 2.4, caption: "ブラウザですぐ遊べる。インストール不要"),
                    Clip(dir: "02_hongkong", start: 30, dur: 3.0, caption: "タップでジャンプ、長押しで高く、下スワイプでスライディング"),
-                   Clip(dir: "03_taipei", start: 0, dur: 2.6, caption: "香港、台北、名古屋、金門……全 7 ステージ"),
+                   Clip(dir: "03_taipei", start: 0, dur: 2.6, caption: "ふたりの思い出の場所が、全 7 ステージに"),
                    Clip(dir: "04_proposal", start: 120, dur: 3.4, caption: "道中にはふたりの物語。プロポーズ"),
                    Clip(dir: "06_engagement", start: 162, dur: 2.6, caption: "結納（文定）の甘いお茶"),
                    Clip(dir: "07_finale", start: 90, dur: 4.06, caption: "そして結婚式へ。ランキング上位 3 名はステージで表彰")
@@ -83,11 +83,11 @@ let COPY: [String: Copy] = [
                    Feature(shot: "photo", title: "照片沖印寄到府", line: "賓客選好的一張照片，婚禮後沖印並郵寄。"),
                    Feature(shot: "admin", title: "新人專用管理畫面", line: "在線賓客、獎品與資料，一個畫面全部掌握。")
                ],
-               gameEyebrow: "App 裡的 Unity 3D 遊戲", gameLine: "陪新人從香港一路跑到婚禮會場",
+               gameEyebrow: "App 裡的 Unity 3D 遊戲", gameLine: "陪新人一路跑到婚禮會場",
                clips: [
                    Clip(dir: "01_title", start: 0, dur: 2.4, caption: "打開網頁就能玩，不用安裝"),
                    Clip(dir: "02_hongkong", start: 30, dur: 3.0, caption: "點一下跳、長按跳更高，往下滑就滑行"),
-                   Clip(dir: "03_taipei", start: 0, dur: 2.6, caption: "香港、台北、名古屋、金門……共七關"),
+                   Clip(dir: "03_taipei", start: 0, dur: 2.6, caption: "新人的回憶之地，化成七個關卡"),
                    Clip(dir: "04_proposal", start: 120, dur: 3.4, caption: "沿途重現兩人的愛情故事：求婚"),
                    Clip(dir: "06_engagement", start: 162, dur: 2.6, caption: "文定奉甜茶"),
                    Clip(dir: "07_finale", start: 90, dur: 4.06, caption: "最後抵達婚禮會場！排行榜即時更新，前三名上台領獎")
