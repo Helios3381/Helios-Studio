@@ -5,7 +5,7 @@ export default {
 
   'hero.eyebrow': '獨立工作室・遊戲／App／網站',
   'hero.title': '<span class="nw"><em>點亮</em>每個日常時刻</span><span class="nw">的遊戲與 App。</span>',
-  'hero.lead': 'Helios Studio 從企劃到開發，打造遊戲、手機 App 與網站。也為你的特別日子製作獨一無二的 App，例如讓賓客津津樂道的婚禮派對遊戲。',
+  'hero.lead': 'Helios Studio 從企劃到開發，打造遊戲、手機 App 與網站。也為你的特別日子製作獨一無二的 App。',
   'nf.title': '找不到這個頁面', 'nf.text': '可能是連結有誤，或頁面已經搬家了。', 'nf.home': '回到首頁',
   'hero.cta': '開始合作', 'hero.cta2': '看看作品',
   'hero.f2': '種語言：英文、日文、繁體中文', 'hero.f3': '年工程經驗',
@@ -46,7 +46,7 @@ export default {
   'case.eyebrow': '案例', 'case.title': '每位賓客都能一起玩的婚禮',
   'case.sub': '我們為一場 100 位以上賓客的婚禮，製作了掃 QR Code 就能打開的派對 Web App，不用安裝也不用註冊。',
   'case.video': '觀看介紹影片', 'case.vsrc': 'assets/generated/video/wedding-promo-zh.mp4?v=3', 'case.vposter': 'assets/generated/video/wedding-promo-zh.jpg?v=3', 'case.valt': '婚禮派對遊樂園介紹影片',
-  'inv.video': '喜帖：婚禮套組的另一半', 'inv.sub': '婚禮前，賓客會收到喜帖網站：打開信封、查看會場、回覆出席。婚禮當天，再從這裡進入派對 App。',
+  'inv.video': '婚禮邀請函網站', 'inv.sub': '婚禮前，賓客會收到喜帖網站：打開信封、查看會場、回覆出席。',
   'inv.vsrc': 'assets/generated/video/invite-promo-zh.mp4', 'inv.vposter': 'assets/generated/video/invite-promo-zh.jpg', 'inv.valt': '婚禮邀請函網站介紹影片',
   'case.cap': '婚禮派對遊樂園的首頁畫面',
   'c1.t': '集章活動', 'c1.d': '四個活動、四枚印章，集滿就能拿到加碼。',
@@ -64,7 +64,7 @@ export default {
 
   'about.eyebrow': '創辦人', 'about.role': '軟體工程師・遊戲開發者',
   'about.p1': '2020 年畢業於香港理工大學電子及資訊工程學系，畢業後於香港從事軟體開發工作，2024 年起以日本為據點。',
-  'about.p2': '具備逾六年軟體開發經驗，專業領域涵蓋前端與後端開發，以及機器人與產業設備軟體。創立 Helios Studio，致力於開發自有遊戲與應用程式，並為客戶量身打造兼具創意與品質的客製化 App，讓每一個重要時刻更加難忘。',
+  'about.p2': '具備逾六年軟體開發經驗，專業領域涵蓋前端與後端開發，以及機器人與產業設備軟體。致力於開發自有遊戲與應用程式，並為客戶量身打造兼具創意與品質的客製化 App，讓每一個重要時刻更加難忘。',
   'about.lang': '語言', 'about.langs': '英文、日文、粵語、普通話',
 
   'ct.eyebrow': '聯絡我們', 'ct.title': '一起來做點什麼吧',
