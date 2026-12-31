@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Helios Studio</title>
+<meta name="description" content="Helios Studio is an independent studio building games, mobile apps and websites, and taking custom commissions such as wedding party games. English, 日本語, 繁體中文.">
+<meta name="theme-color" content="#0b1020">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Helios Studio">
+<meta property="og:description" content="Games, apps and custom commissions in English, Japanese and Traditional Chinese.">
+<meta property="og:image" content="https://helios3381.github.io/Helios-Studio/assets/generated/icons/og-image.png?v=2">
+<meta property="og:url" content="https://helios3381.github.io/Helios-Studio/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="assets/generated/icons/favicon.svg?v=2">
+<link rel="apple-touch-icon" href="assets/generated/icons/apple-touch-icon.png?v=2">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=8">
+<script type="module" src="js/app.js?v=8"></script>
+</head>
+<body>
+<a class="skip" href="#work" data-i18n="nav.skip">Skip to content</a>
+
+<header class="top" id="top">
+  <a class="brand" href="#main" aria-label="Helios Studio"><img src="assets/generated/icons/favicon.svg?v=2" alt="" width="36" height="36"><span>Helios <b>Studio</b></span></a>
+  <nav class="menu" id="menu" aria-label="Main">
+    <a href="#work" data-i18n="nav.work">Work</a>
+    <a href="#services" data-i18n="nav.services">What we do</a>
+    <a href="#about" data-i18n="nav.about">Founder</a>
+    <a href="#faq" data-i18n="nav.faq">FAQ</a>
+  </nav>
+  <div class="langs" role="group" aria-label="Language">
+    <button data-lang="en">EN</button><button data-lang="ja">日本語</button><button data-lang="zh-Hant">繁中</button>
+  </div>
+  <button class="round sky" id="sky" aria-pressed="false" data-i18n-attr="aria-label:nav.sky" aria-label="Switch between day and night">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-moon" d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/><g class="i-sun"><circle cx="12" cy="12" r="4.6"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></g></svg>
+  </button>
+  <a class="btn small" href="#contact" data-i18n="nav.contact">Get in touch</a>
+  <button class="round burger" id="burger" aria-expanded="false" aria-controls="menu" data-i18n-attr="aria-label:nav.menu" aria-label="Menu">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+  </button>
+</header>
+
+<main id="main">
+    <section class="hero" id="hero">
+    <div class="scenes" id="scenes" aria-hidden="true">
+      <div class="scene s1 on"><img src="assets/generated/scenes/night.webp" alt=""></div>
+      <div class="scene s2"><img sizes="(max-width:780px) 640px, 100vw" data-srcset="assets/generated/scenes/hongkong-1280.webp 1280w, assets/generated/scenes/hongkong.webp 1920w" alt=""></div>
+      <div class="scene s3"><img sizes="(max-width:780px) 640px, 100vw" data-srcset="assets/generated/scenes/wedding-1280.webp 1280w, assets/generated/scenes/wedding.webp 1920w" alt=""></div>
+      <div class="scene s4"><img sizes="(max-width:780px) 640px, 100vw" data-srcset="assets/generated/scenes/nagoya-1280.webp 1280w, assets/generated/scenes/nagoya.webp 1920w" alt=""></div>
+    </div>
+    <svg class="arc" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path id="arc"/></svg>
+    <button class="lio" id="lio" role="slider" aria-valuemin="0" aria-valuemax="3" aria-valuenow="0" data-i18n-attr="aria-label:hero.lio" aria-label="Move the sun to switch works"><img src="assets/generated/mascot/lio-wave.svg" alt="" width="400" height="400" draggable="false"></button>
+    <p class="hint" id="hint" data-i18n="hero.hint">Drag the sun</p>
+    <div class="say">
+      <h1 data-i18n-html="hero.title"><span>Games and apps</span> <span>that light up</span> <span>everyday moments.</span></h1>
+      <p data-i18n="hero.lead">We design and build games, mobile apps and websites. We also make one-of-a-kind apps for your special day.</p>
+      <div class="row"><a class="btn" href="#contact" data-i18n="hero.cta">Start a project</a><button class="btn line" id="hero-go" data-i18n="h1.btn">See the game</button></div>
+    </div>
+    <div class="stops" id="stops" role="group" data-i18n-attr="aria-label:hero.stops" aria-label="Choose a work">
+      <button><b class="full" data-i18n="h1.name">Hero of the Demon Realm</b><b class="short" data-i18n="h1.short">RPG</b><em data-i18n="h1.sub">3D action RPG</em></button>
+      <button><b class="full" data-i18n="h2.name">Wedding party app</b><b class="short" data-i18n="h2.short">Party app</b><em data-i18n="h2.sub">Shown: LOVE RUN, Hong Kong stage</em></button>
+      <button><b class="full" data-i18n="h3.name">Wedding invitation</b><b class="short" data-i18n="h3.short">Invitation</b><em data-i18n="h3.sub">Shown: LOVE RUN, garden stage</em></button>
+      <button><b class="full" data-i18n="h4.name">Japan Footprints</b><b class="short" data-i18n="h4.short">Travel</b><em data-i18n="h4.sub">Shown: LOVE RUN, Nagoya stage</em></button>
+    </div>
+  </section>
+
+    <section class="game" id="work">
+    <div class="in two">
+      <div>
+        <h2 data-i18n="game.name">Hero of the Demon Realm</h2>
+        <p class="kind" data-i18n="game.kind">3D action RPG in three languages. In development for PC, iOS and Android</p>
+        <p data-i18n="game.desc">The Hero has slain the Demon King and the world lives in the light. His guard Zain rallies the hunted demons, builds a legion in hiding and sets out to plunge the world back into night.</p>
+        <dl class="nums">
+          <div><dt data-i18n="game.chapters">chapters</dt><dd>16</dd></div>
+          <div><dt data-i18n="game.bosses">bosses</dt><dd>27</dd></div>
+        </dl>
+      </div>
+      <button class="screen" id="trailer" data-video="demonking-trailer">
+        <video id="clip" muted loop playsinline preload="none" poster="assets/generated/video/demonking-scene2-en.webp" aria-hidden="true"></video>
+        <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><b data-i18n="game.play">Play the trailer</b></span>
+      </button>
+    </div>
+    <div class="in">
+      <h3 data-i18n="game.scenes">Start from a scene</h3>
+      <div class="chaps">
+        <button data-scene="0"><img src="assets/generated/video/demonking-scene1-en.webp" data-lang-src="assets/generated/video/demonking-scene1-{l}.webp" alt="" width="480" height="270" loading="lazy"><b data-i18n="g1.t">Companions</b><small data-i18n="g1.d">Build your legion together</small></button>
+        <button data-scene="1"><img src="assets/generated/video/demonking-scene2-en.webp" data-lang-src="assets/generated/video/demonking-scene2-{l}.webp" alt="" width="480" height="270" loading="lazy"><b data-i18n="g2.t">Combat</b><small data-i18n="g2.d">Combos, parries and dodges</small></button>
+        <button data-scene="2"><img src="assets/generated/video/demonking-scene3-en.webp" data-lang-src="assets/generated/video/demonking-scene3-{l}.webp" alt="" width="480" height="270" loading="lazy"><b data-i18n="g3.t">Blade clash</b><small data-i18n="g3.d">Face to face with Lucas the Hero</small></button>
+        <button data-scene="3"><img src="assets/generated/video/demonking-scene4-en.webp" data-lang-src="assets/generated/video/demonking-scene4-{l}.webp" alt="" width="480" height="270" loading="lazy"><b data-i18n="g4.t">Hideout</b><small data-i18n="g4.d">Grow the Ashen Nest and its city</small></button>
+        <button data-scene="4"><img src="assets/generated/video/demonking-scene5-en.webp" data-lang-src="assets/generated/video/demonking-scene5-{l}.webp" alt="" width="480" height="270" loading="lazy"><b data-i18n="g5.t">The continent</b><small data-i18n="g5.d">Travel across Valdia</small></button>
+      </div>
+    </div>
+  </section>
+
+    <section class="party" id="case">
+    <div class="in">
+      <h2 data-i18n="case.title">A wedding where every guest plays</h2>
+      <p class="sub" data-i18n="case.sub">A party web app we built for a wedding with 100+ guests. They open it by scanning a QR code. There is nothing to install and no sign-up. It speaks English, Japanese and Traditional Chinese.</p>
+      <div class="tour">
+        <div class="tabs" id="tabs" role="tablist" data-i18n-attr="aria-label:case.tour" aria-label="Screens of the app">
+        <button role="tab" aria-controls="phone" aria-selected="true" data-screen="home"><b data-i18n="c1.t">Stamp rally</b><span data-i18n="c1.d">Four activities, four stamps. Finishing them all unlocks a bonus.</span></button>
+        <button role="tab" aria-controls="phone" aria-selected="false" data-screen="draw"><b data-i18n="c2.t">Fair prize card draw</b><span data-i18n="c2.d">Only three rare cards for the whole hall, with equal odds for every guest and no double winners.</span></button>
+        <button role="tab" aria-controls="phone" aria-selected="false" data-screen="wish"><b data-i18n="c3.t">Live wishes</b><span data-i18n="c3.d">Messages fly across every phone the moment they are sent.</span></button>
+        <button role="tab" aria-controls="phone" aria-selected="false" data-screen="fort"><b data-i18n="c4.t">A letter and a fortune</b><span data-i18n="c4.d">Tap the wax seal to open a letter from the couple.</span></button>
+        <button role="tab" aria-controls="phone" aria-selected="false" data-screen="photo"><b data-i18n="c5.t">Photo prints by mail</b><span data-i18n="c5.d">Guests pick one photo. It is printed and mailed after the wedding.</span></button>
+        <button role="tab" aria-controls="phone" aria-selected="false" data-screen="admin"><b data-i18n="c6.t">Admin console</b><span data-i18n="c6.d">See who is online, manage prizes and fix data. Protected by Google sign-in.</span></button>
+        </div>
+        <p class="tab-note" id="tab-note" aria-hidden="true"></p>
+        <figure class="phone"><img id="phone" src="assets/images/wedding-app/home-en.webp" data-lang-src="assets/images/wedding-app/home-{l}.webp" alt="" width="540" height="1168" loading="lazy"></figure>
+        <button class="screen run" data-video="wedding-promo">
+          <img src="assets/generated/scenes/hongkong-1280.webp" alt="" loading="lazy">
+          <span class="cap"><b>LOVE RUN</b><span data-i18n="case.run">The game inside the app. It has a live leaderboard, and the top three go on stage.</span></span>
+          <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><b data-i18n="case.play">Play the video</b></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+    <section class="invite" id="invite">
+    <div class="in two">
+      <div>
+        <h2 data-i18n="iv.title">Open an invitation with your own names</h2>
+        <p data-i18n="iv.sub">Enter two names and a date, and the card in the envelope changes as you type. The real invitation site also has photos, venue directions, calendar links and an RSVP form, in three languages and with lunar calendar dates.</p>
+        <div class="fields">
+          <label for="name-a"><span data-i18n="iv.names">Your names</span></label>
+          <div class="pair"><input id="name-a" maxlength="14" autocomplete="off"><i>&amp;</i><input id="name-b" maxlength="14" autocomplete="off" data-i18n-attr="aria-label:iv.other" aria-label="The other name"></div>
+          <label for="wedding-date"><span data-i18n="iv.date">Wedding day</span></label>
+          <input id="wedding-date" type="date">
+        </div>
+        <div class="row"><button class="btn" id="ask-invitation" data-i18n="iv.cta">Ask about this</button><button class="btn line" data-video="invite-promo" data-i18n="iv.play">Watch the video</button></div>
+      </div>
+      <button class="envelope" id="envelope" aria-expanded="false" data-i18n-attr="aria-label:iv.envelope" aria-label="Open the envelope">
+        <span class="card"><b class="xi">囍</b><span class="names"><span id="card-a"></span><i>&amp;</i><span id="card-b"></span></span><span id="card-date"></span><span class="count" id="card-count"></span></span>
+        <span class="back"></span><span class="flap"></span><span class="front"></span><span class="seal">囍</span>
+        <span class="tip" id="envelope-tip"></span>
+      </button>
+    </div>
+  </section>
+
+    <section class="trip" id="trip">
+    <div class="in two">
+      <div>
+        <h2 data-i18n="trip.name">Japan Footprints</h2>
+        <p class="kind" data-i18n="trip.kind">Travel journal app. In development for iOS</p>
+        <p data-i18n="trip.desc">Record a trip and the prefectures you visited fill in on the map, one by one. It also keeps spots and places you have lived, and imports from and exports to OneNote.</p>
+        <p data-i18n="trip.try">Pick the places you have been.</p>
+        <p class="tally"><b id="map-count">0</b><span>/ 47</span><em id="map-last" data-i18n="trip.none">Nothing picked yet</em></p>
+        <div class="row"><button class="btn line" id="map-undo" data-i18n="trip.undo">Undo</button><button class="btn line" id="map-clear" data-i18n="trip.clear">Clear all</button></div>
+      </div>
+      <figure><svg id="map" viewBox="86 0 163 178" role="group" data-i18n-attr="aria-label:trip.map" aria-label="Map of Japan"></svg><figcaption data-i18n="trip.credit">Map: Global Map Japan (GSI), modified</figcaption></figure>
+    </div>
+  </section>
+
+    <section id="services">
+    <div class="in">
+      <h2 data-i18n="svc.title">Custom apps, made for you</h2>
+      <p class="sub" data-i18n="svc.sub">We plan, design, build and launch it with you. Small projects and personal commissions are welcome.</p>
+      <ul class="svc">
+      <li><h3 data-i18n="s1.t">Wedding and event games</h3><p data-i18n="s1.d">Mini games, prize draws, guest messages and photo collection. For company events too.</p></li>
+      <li><h3 data-i18n="s2.t">Games</h3><p data-i18n="s2.d">Games for PC, mobile and the browser, from casual to story-driven RPGs.</p></li>
+      <li><h3 data-i18n="s3.t">Mobile and Windows apps</h3><p data-i18n="s3.d">Native iOS and Android apps and Windows desktop apps, from prototype to release.</p></li>
+      <li><h3 data-i18n="s4.t">Websites and web apps</h3><p data-i18n="s4.d">With realtime databases, sign-in, forms and admin consoles.</p></li>
+      <li><h3 data-i18n="s5.t">Three languages from the start</h3><p data-i18n="s5.d">Everything can ship in English, Japanese and Traditional Chinese.</p></li>
+      <li><h3 data-i18n="s6.t">Tools and automation</h3><p data-i18n="s6.d">Data entry, spreadsheets and links to Google or Microsoft services.</p></li>
+      </ul>
+      <h3 class="gap" data-i18n="proc.title">From idea to launch</h3>
+      <ol class="steps">
+      <li><span class="stand"><img src="assets/generated/mascot/lio-sleep.svg" alt="" width="92" height="92" loading="lazy"></span><b data-i18n="st1.t">Free consultation</b><p data-i18n="st1.d">Tell us what you want to make, your date and your budget.</p></li>
+      <li><span class="stand"><img src="assets/generated/mascot/lio-think.svg" alt="" width="92" height="92" loading="lazy"></span><b data-i18n="st2.t">Plan and estimate</b><p data-i18n="st2.d">We propose features, a schedule and a fixed quote.</p></li>
+      <li><span class="stand"><img src="assets/generated/mascot/lio-play.svg" alt="" width="92" height="92" loading="lazy"></span><b data-i18n="st3.t">Build and preview</b><p data-i18n="st3.d">You try it on your own phone as it grows.</p></li>
+      <li><span class="stand"><img src="assets/generated/mascot/lio-cheer.svg" alt="" width="92" height="92" loading="lazy"></span><b data-i18n="st4.t">Launch and support</b><p data-i18n="st4.d">We publish it and stay with you until the big day.</p></li>
+      </ol>
+    </div>
+  </section>
+
+    <section class="about" id="about">
+    <div class="in who">
+      <img src="assets/generated/icons/favicon.svg?v=2" alt="" width="240" height="240" loading="lazy">
+      <div>
+        <h2>Helios Wong</h2>
+        <p class="place"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7.5 7.5 0 0 0-7.5 7.5C4.5 15 12 22 12 22s7.5-7 7.5-12.5A7.5 7.5 0 0 0 12 2zm0 4.7a2.8 2.8 0 1 1 0 5.6 2.8 2.8 0 0 1 0-5.6z"/></svg><span data-i18n="about.place">Nagoya, Japan</span></p>
+        <p class="kind" data-i18n="about.role">Founder. Software engineer and game developer</p>
+        <p data-i18n="about.bio">Graduated from The Hong Kong Polytechnic University in 2020 in Electronic and Information Engineering, then worked in software development in Hong Kong. Based in Japan since 2024. Over six years of experience, from front end and back end to software for robots and industrial equipment.</p>
+        <p><span data-i18n="about.langs">Languages: Japanese, English, Traditional Chinese</span><br>C#, C++, Java, Kotlin, JavaScript, TypeScript, Swift</p>
+        <a class="btn line" href="https://www.linkedin.com/in/helios-wong/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+    <section class="contact" id="contact">
+    <div class="in">
+      <div class="ct-head">
+        <div><h2 data-i18n="ct.title">Put your request together</h2><p class="sub" data-i18n="ct.sub">Pick what fits and the message writes itself. Leave anything open that you have not decided. We usually reply within two business days.</p></div>
+        <img id="ct-lio" src="assets/generated/mascot/lio-think.svg" alt="" width="150" height="150" loading="lazy">
+      </div>
+      <div class="sheet">
+        <form id="cf">
+          <fieldset><legend data-i18n="ct.type">What you want to make</legend><div class="chips">
+          <label><input type="checkbox" name="types" value="wedding"><span data-i18n="ct.o1">Wedding or event app</span></label>
+          <label><input type="checkbox" name="types" value="invitation"><span data-i18n="ct.o2">Invitation site</span></label>
+          <label><input type="checkbox" name="types" value="game"><span data-i18n="ct.o3">Game</span></label>
+          <label><input type="checkbox" name="types" value="app"><span data-i18n="ct.o4">Mobile app</span></label>
+          <label><input type="checkbox" name="types" value="web"><span data-i18n="ct.o5">Website or web app</span></label>
+          <label><input type="checkbox" name="types" value="other"><span data-i18n="ct.o6">Something else</span></label>
+          </div></fieldset>
+          <fieldset><legend data-i18n="ct.feat">What it should do</legend><div class="chips">
+          <label><input type="checkbox" name="feats" value="minigame"><span data-i18n="ct.f1">Mini game</span></label>
+          <label><input type="checkbox" name="feats" value="draw"><span data-i18n="ct.f2">Prize draw</span></label>
+          <label><input type="checkbox" name="feats" value="ranking"><span data-i18n="ct.f3">Leaderboard</span></label>
+          <label><input type="checkbox" name="feats" value="messages"><span data-i18n="ct.f4">Guest messages</span></label>
+          <label><input type="checkbox" name="feats" value="photos"><span data-i18n="ct.f5">Photo collection</span></label>
+          <label><input type="checkbox" name="feats" value="rsvp"><span data-i18n="ct.f6">RSVP form</span></label>
+          <label><input type="checkbox" name="feats" value="admin"><span data-i18n="ct.f7">Sign-in and admin</span></label>
+          <label><input type="checkbox" name="feats" value="integration"><span data-i18n="ct.f9">Google or Microsoft links</span></label>
+          </div></fieldset>
+          <fieldset><legend data-i18n="ct.lang">Languages</legend><div class="chips">
+          <label><input type="checkbox" name="langs" value="ja"><span data-i18n="ct.l1">Japanese</span></label>
+          <label><input type="checkbox" name="langs" value="zh"><span data-i18n="ct.l2">Chinese</span></label>
+          <label><input type="checkbox" name="langs" value="en"><span data-i18n="ct.l3">English</span></label>
+          </div></fieldset>
+          <div class="half">
+            <label><span data-i18n="ct.date">Date you need it</span><input type="date" name="date"></label>
+            <label><span data-i18n="ct.budget">Budget (optional)</span><input name="budget" maxlength="40" autocomplete="off"></label>
+          </div>
+          <label><span data-i18n="ct.name">Your name</span><input name="name" maxlength="40" autocomplete="name"></label>
+          <label><span data-i18n="ct.msg">Anything else (optional)</span><textarea name="msg" rows="3" maxlength="600"></textarea></label>
+        </form>
+        <div class="paper">
+          <h3 data-i18n="ct.result">Your message</h3>
+          <pre id="brief" tabindex="0"></pre>
+          <div class="row"><button class="btn" id="ct-copy" data-i18n="ct.copy">Copy the text</button><a class="btn line" id="ct-gmail" target="_blank" rel="noopener" data-i18n="ct.gmail">Open in Gmail</a><a class="btn line" id="ct-mail" data-i18n="ct.mail">Open in mail app</a></div>
+          <p class="to"><span id="ct-to"><span data-i18n="ct.to">To</span> <b id="ct-address"></b></span><a href="https://www.linkedin.com/in/helios-wong/" target="_blank" rel="noopener">LinkedIn</a></p>
+          <p class="status" id="ct-status" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+    <section id="faq">
+    <div class="in">
+      <h2 data-i18n="faq.title">Questions we hear</h2>
+      <div class="qa">
+      <details><summary data-i18n="q1.q">Do you take small or personal projects?</summary><p data-i18n="q1.a">Yes, both are welcome. We also take personal commissions, such as wedding apps.</p></details>
+      <details><summary data-i18n="q2.q">How is the price set?</summary><p data-i18n="q2.a">It depends on the features and the schedule. The consultation is free, and then you get a fixed quote.</p></details>
+      <details><summary data-i18n="q3.q">Do guests have to install an app?</summary><p data-i18n="q3.a">No, nothing to install. The wedding app opens from a QR code, with no sign-up. We also build apps that are installed, so feel free to ask.</p></details>
+      <details><summary data-i18n="q4.q">How many guests can use it at once?</summary><p data-i18n="q4.a">Several hundred people at the same time. We also have experience with events of 100+ people. For larger events, please contact us.</p></details>
+      <details><summary data-i18n="q5.q">Which languages are possible?</summary><p data-i18n="q5.a">Japanese, Chinese and English. For other languages, please contact us.</p></details>
+      <details><summary data-i18n="q6.q">Can I see it while it is being built?</summary><p data-i18n="q6.a">Yes. You can try it on your own phone and give feedback at any time.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="in foot-in">
+    <a class="brand" href="#main"><img src="assets/generated/icons/favicon.svg?v=2" alt="" width="36" height="36" loading="lazy"><span>Helios <b>Studio</b></span></a>
+    <img class="nap" src="assets/generated/mascot/lio-sleep.svg" alt="" width="92" height="92" loading="lazy">
+    <p id="copyright"></p>
+  </div>
+</footer>
+
+<a class="btn stick" id="stick" href="#contact" data-i18n="hero.cta">Start a project</a>
+
+<dialog class="player" id="player">
+  <button class="round" id="player-close" data-i18n-attr="aria-label:player.close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <video id="player-video" controls playsinline></video>
+  <div class="player-scenes" id="player-scenes" hidden>
+    <button data-scene="0" data-i18n="g1.t">Companions</button><button data-scene="1" data-i18n="g2.t">Combat</button><button data-scene="2" data-i18n="g3.t">Blade clash</button><button data-scene="3" data-i18n="g4.t">Hideout</button><button data-scene="4" data-i18n="g5.t">The continent</button>
+  </div>
+</dialog>
+</body>
+</html>
